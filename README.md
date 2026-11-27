@@ -31,7 +31,7 @@ Wallpapers e imagens (`wallpapers/`, `*.jpg`, `*.png`) ficam fora do git.
 Requisitos: `git`, `stow` e KDE Plasma 6.
 
 ```bash
-git clone <url-do-repo> ~/projetos/y2k-kde
+git clone https://github.com/yannbastos/y2k-kde.git ~/projetos/y2k-kde
 cd ~/projetos/y2k-kde
 stow -t ~ colors                       # cria os links na home
 plasma-apply-colorscheme SteelSilver   # aplica o esquema de cores
