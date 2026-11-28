@@ -1,0 +1,68 @@
+# y2k-kde — prompt em duas linhas (mockup: Konsole // TTY-01)
+# Trocar de variante = trocar a linha "palette" abaixo.
+"$schema" = 'https://starship.rs/config-schema.json'
+add_newline = true
+palette = "steel_silver"
+
+format = """
+[┌─](fg:muted)[ SLUS-Y2K ](bg:accent fg:bg)[──](fg:muted)$directory$git_branch$git_status$fill$time
+[└─](fg:muted)$character"""
+
+[directory]
+format = '[\[ $path \]]($style)'
+style = "fg:key"
+truncation_length = 3
+truncate_to_repo = false
+
+[git_branch]
+format = '[──](fg:muted)[ $branch ]($style)'
+style = "fg:key"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "fg:alert"
+
+[fill]
+symbol = " "
+
+[time]
+disabled = false
+format = "[$time]($style)"
+style = "fg:muted"
+time_format = "%H:%M:%S"
+
+[character]
+success_symbol = "[▶](fg:accent)"
+error_symbol = "[▶](fg:alert)"
+
+[palettes.steel_silver]
+bg = "#161C21"
+fg = "#C8D2DC"
+accent = "#5797B5"
+key = "#77A9AC"
+muted = "#8794A0"
+alert = "#C8102E"
+
+[palettes.toxic]
+bg = "#060805"
+fg = "#DCE0C8"
+accent = "#7BD13A"
+key = "#CFDB70"
+muted = "#8E957C"
+alert = "#E8485F"
+
+[palettes.red_eye]
+bg = "#0A0405"
+fg = "#D8CFCB"
+accent = "#E7B362"
+key = "#D9767A"
+muted = "#9A8A86"
+alert = "#C8102E"
+
+[palettes.millennium]
+bg = "#0E1220"
+fg = "#E8DCC4"
+accent = "#6E86F0"
+key = "#B9C4F5"
+muted = "#8C93AE"
+alert = "#E2562B"
