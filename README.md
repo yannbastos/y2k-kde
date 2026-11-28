@@ -35,7 +35,7 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 | `wallpapers` | um wallpaper por variante | `~/.local/share/wallpapers/y2k-kde/` |
 | `assets` | **modelos** (Konsole e seu perfil, abas, Aurorae, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
 | `plasma` | estilo do Plasma `Y2K` (painel, popups, widgets, tooltip) | `~/.local/share/plasma/desktoptheme/Y2K/` |
-| `fish` | o comando `tema` | `~/.config/fish/functions/` |
+| `fish` | os comandos `tema` e `y2k-painel` | `~/.config/fish/functions/` |
 | `plasmoid` | widgets `org.y2k.hud` (Y2K HUD), `org.y2k.switcher` (Y2K Variantes) e `org.y2k.launcher` (Y2K Launcher) | `~/.local/share/plasma/plasmoids/` |
 
 `docs/mockup/` é só referência visual e não é pacote do Stow. Imagens `*.jpg` e a pasta `refs/`
@@ -159,6 +159,10 @@ Os três arquivos gerados continuam na home.
 
 - **Widget:** botão direito na área de trabalho → "Adicionar widgets" → procure **Y2K HUD**.
 - **Botões de variante:** botão direito no painel → "Adicionar widgets" → **Y2K Variantes**.
+- **Visibilidade do painel:** com o widget Y2K Variantes já no painel, rode `y2k-painel` uma vez. O
+  painel fica flutuante e "esquiva janelas": some quando uma janela encosta e volta com o mouse na
+  borda. Para voltar a "sempre visível":
+  `qdbus6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript 'panels().forEach(function(p){p.hiding="none"})'`
 - **Painel e ícone do menu:** são configurados manualmente. O ícone é
   `~/.local/share/y2k-kde/y2k-star.svg`.
 
