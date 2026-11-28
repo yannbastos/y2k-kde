@@ -28,48 +28,72 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 
 | Pacote | O que tem | Onde aparece na home |
 |---|---|---|
-| `colors` | esquema de cores `SteelSilver.colors` | `~/.local/share/color-schemes/` |
-| `konsole` | esquema, perfil `Y2K` e imagens de fundo | `~/.local/share/konsole/` |
-| `fastfetch` | `config.jsonc` e logo `y2k-eye.txt` | `~/.config/fastfetch/` |
+| `colors` | 4 esquemas: `SteelSilver`, `Toxic`, `RedEye`, `Millennium` | `~/.local/share/color-schemes/` |
+| `konsole` | perfil `Y2K` e imagens de fundo | `~/.local/share/konsole/` |
+| `fastfetch` | logo `y2k-eye.txt` | `~/.config/fastfetch/` |
 | `fonts` | Michroma, Rajdhani, Share Tech Mono, Bebas Neue e Archivo | `~/.local/share/fonts/y2k-kde/` |
 | `wallpapers` | um wallpaper por variante | `~/.local/share/wallpapers/y2k-kde/` |
-| `starship` | prompt do shell | `~/.config/starship.toml` |
-| `plasmoid` | widget `org.y2k.hud` (Y2K HUD) | `~/.local/share/plasma/plasmoids/` |
-| `assets` | ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
+| `assets` | **modelos** (Konsole, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
+| `fish` | o comando `tema` | `~/.config/fish/functions/` |
+| `plasmoid` | widgets `org.y2k.hud` (Y2K HUD) e `org.y2k.switcher` (Y2K Variantes) | `~/.local/share/plasma/plasmoids/` |
 
 `docs/mockup/` é só referência visual e não é pacote do Stow. Imagens `*.jpg` e a pasta `refs/`
 (referências externas) ficam fora do git. Os PNGs do tema são arte original e vão para o repo.
 
+## O comando `tema`
+
+O repo guarda **modelos**; o comando `tema` gera os arquivos da variante ativa **fora do repo**,
+então o git não fica sujo ao trocar de variante.
+
+```fish
+tema              # mostra a variante atual
+tema steel        # ou: toxic | red-eye | millennium
+```
+
+Cada troca aplica o esquema de cores, o wallpaper e os ícones (Papirus claro em Steel e Millennium,
+escuro em Toxic e Red Eye) e gera:
+
+| Arquivo gerado (não editar) | Modelo no repo |
+|---|---|
+| `~/.config/starship.toml` | `assets/.local/share/y2k-kde/starship.base.toml` |
+| `~/.config/fastfetch/config.jsonc` | `assets/.local/share/y2k-kde/fastfetch.base.jsonc` |
+| `~/.local/share/konsole/Y2KCurrent.colorscheme` | `assets/.local/share/y2k-kde/konsole/<variante>.colorscheme.in` |
+
+A variante ativa fica em `~/.local/state/y2k-kde/current`. Abra um Konsole novo para ver o terminal.
+
 ## Instalação numa máquina nova
 
-Requisitos: `git`, `stow`, KDE Plasma 6, Konsole, fastfetch e starship.
+Requisitos: `git`, `stow`, fish, KDE Plasma 6, Konsole, fastfetch, starship e o tema de ícones Papirus.
+Os comandos abaixo são para o fish.
 
-```bash
+```fish
 git clone https://github.com/yannbastos/y2k-kde.git ~/projetos/y2k-kde
 cd ~/projetos/y2k-kde
 # cria os destinos antes, para o stow não linkar pastas inteiras
-mkdir -p ~/.config/fastfetch ~/.local/share/{color-schemes,konsole,fonts,wallpapers/y2k-kde,plasma/plasmoids,y2k-kde}
-mkdir -p ~/.local/share/fonts/y2k-kde
-stow -t ~ colors konsole fastfetch fonts wallpapers starship plasmoid assets
+mkdir -p ~/.config/fastfetch ~/.config/fish/functions ~/.local/share/{color-schemes,konsole,wallpapers/y2k-kde,y2k-kde,plasma/plasmoids,fonts/y2k-kde}
+stow -t ~ colors konsole fastfetch fonts wallpapers assets fish plasmoid
 fc-cache -f                                                                                # registra as fontes
 kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Y2K.profile    # perfil padrão do Konsole
-plasma-apply-colorscheme SteelSilver                                                       # cores
-plasma-apply-wallpaperimage ~/.local/share/wallpapers/y2k-kde/steel-silver.png             # wallpaper
+tema steel                                                                                 # gera os arquivos e aplica
 ```
 
 Para o prompt, adicione no fim do `~/.config/fish/config.fish`: `starship init fish | source`.
 
 Se já existir um arquivo real com o mesmo nome, o Stow não sobrescreve: mova-o antes.
-O fundo do Konsole usa o caminho `/home/yannfb/...`: com outro usuário, ajuste a linha
-`Wallpaper=` de `SteelSilver.colorscheme`.
-
-Para desfazer os links: `stow -D -t ~ colors konsole fastfetch fonts wallpapers starship plasmoid assets`.
+Para desfazer os links: `stow -D -t ~ colors konsole fastfetch fonts wallpapers assets fish plasmoid`.
+Os três arquivos gerados continuam na home.
 
 ## Depois do stow
 
 - **Widget:** botão direito na área de trabalho → "Adicionar widgets" → procure **Y2K HUD**.
+- **Botões de variante:** botão direito no painel → "Adicionar widgets" → **Y2K Variantes**.
 - **Painel e ícone do menu:** são configurados manualmente. O ícone é
   `~/.local/share/y2k-kde/y2k-star.svg`.
+
+## Licença dos esquemas de cores
+
+Os arquivos `.colors` derivam do Breeze (KDE) e mantêm o cabeçalho de créditos, sob
+`LGPL-2.0-or-later`.
 
 ## Licença das fontes
 

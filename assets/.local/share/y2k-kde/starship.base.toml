@@ -1,8 +1,7 @@
-# y2k-kde — prompt em duas linhas (mockup: Konsole // TTY-01)
-# Trocar de variante = trocar a linha "palette" abaixo.
+# y2k-kde — MODELO do prompt Starship. Não edite ~/.config/starship.toml: ele é gerado pelo script "tema" a partir deste arquivo.
 "$schema" = 'https://starship.rs/config-schema.json'
 add_newline = true
-palette = "steel_silver"
+palette = "steel_silver"  # trocado pelo script tema
 
 format = """
 [┌─](fg:muted)[ SLUS-Y2K ](bg:accent fg:bg)[──](fg:muted)$directory$git_branch$git_status$fill$time

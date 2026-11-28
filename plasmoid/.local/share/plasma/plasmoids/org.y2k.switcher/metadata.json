@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Id": "org.y2k.switcher",
+        "Name": "Y2K Variantes",
+        "Description": "Botões para trocar a variante do tema y2k-kde (chama o comando fish 'tema')",
+        "Category": "Appearance",
+        "Icon": "preferences-desktop-color",
+        "Authors": [ { "Name": "Yann Bastos" } ],
+        "License": "GPL-2.0+",
+        "Version": "0.1",
+        "Website": "https://github.com/yannbastos/y2k-kde"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
