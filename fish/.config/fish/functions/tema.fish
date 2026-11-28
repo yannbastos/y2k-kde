@@ -137,5 +137,13 @@ function tema --description 'Troca a variante do tema y2k-kde'
         $base/splash/Splash.qml.in > $sdir/contents/splash/Splash.qml
     kwriteconfig6 --file ksplashrc --group KSplash --key Theme org.y2k.splash
     kwriteconfig6 --file ksplashrc --group KSplash --key Engine KSplashQML
+    # 11. Avatar do usuário (AccountsService, o mesmo método do kcm_users). Não pede senha; se o
+    #     sistema passar a exigir, a chamada falha com aviso em vez de abrir janela.
+    set -l avatar $base/avatar/$slug.png
+    if test -f $avatar
+        busctl --system --allow-interactive-authorization=false call org.freedesktop.Accounts \
+            /org/freedesktop/Accounts/User(id -u) org.freedesktop.Accounts.User SetIconFile s $avatar >/dev/null 2>&1
+        or echo "tema: não foi possível trocar o avatar (AccountsService)" >&2
+    end
     echo "✓ $id aplicado — janelas novas do Konsole já vêm na variante"
 end

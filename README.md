@@ -64,6 +64,10 @@ escuro em Toxic e Red Eye) e gera:
 | `~/.local/share/plasma/look-and-feel/org.y2k.splash/` | `assets/.local/share/y2k-kde/splash/` |
 | `~/.local/share/konsole/y2k-tabs.qss` | `assets/.local/share/y2k-kde/konsole-tabs.qss.in` |
 
+O `tema` também troca o **avatar do usuário** pelo de `~/.local/share/y2k-kde/avatar/<variante>.png`,
+via AccountsService (`SetIconFile`, sem senha). Para outra foto, escolha em Configurações do Sistema →
+Usuários; a próxima troca de variante a substitui.
+
 A variante ativa fica em `~/.local/state/y2k-kde/current`. Abra um Konsole novo para ver o terminal.
 
 ## Estilo do Plasma "Y2K"
