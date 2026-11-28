@@ -43,6 +43,8 @@ PlasmoidItem {
         appletInterface: root
         query: root.query
         mergeResults: true
+        // só aplicativos e configurações do sistema: nada de histórico, favoritos do navegador ou arquivos
+        runners: ["krunner_services", "krunner_systemsettings"]
         favoritesModel: rootModel.favoritesModel
     }
 

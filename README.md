@@ -94,7 +94,9 @@ seguem o esquema ativo.
 - **Voltar ao Kickoff:** botão direito no painel → "Adicionar widgets" → **Menu de aplicativos**, e
   remova o Y2K Launcher.
 
-A busca usa todos os buscadores do KRunner, então pode mostrar favoritos e histórico do navegador.
+A busca traz só aplicativos e configurações do sistema (buscadores `krunner_services` e
+`krunner_systemsettings`), sem histórico, favoritos do navegador ou arquivos. O KRunner (`Alt+Espaço`)
+continua buscando em tudo.
 
 ## Perfil do Konsole
 
