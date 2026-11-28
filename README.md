@@ -100,8 +100,9 @@ O próximo `tema` ativa o splash Y2K de novo.
 ## Tela de login
 
 O gerenciador de login usado é o **Plasma Login Manager**, que não aceita temas: só a imagem de fundo.
-Há uma imagem por variante em `~/.local/share/wallpapers/y2k-kde/login-<variante>.png`, com o centro
-e o topo direito livres para o relógio e o campo de senha. A escolha é manual e não segue o `tema`. A recomendada é a neutra, `login-system.png`.
+A imagem fica em `~/.local/share/wallpapers/y2k-kde/login-system.png`, com o centro e o topo
+direito livres para o relógio e o campo de senha. (As `login-<variante>.png` são usadas na tela de
+bloqueio.) **O login usa a imagem neutra fixa `login-system.png`:** é escolhida uma vez, à mão, e não segue o `tema`.
 
 1. `systemsettings kcm_plasmalogin` (módulo "Tela de login").
 2. Tipo de papel de parede: Imagem → adicionar → escolher o PNG (a pasta `.local` é oculta: `Ctrl+H`
@@ -112,16 +113,12 @@ Para voltar: no mesmo módulo, escolha o papel de parede anterior ou use o botã
 
 ## Tela de bloqueio
 
-Usa a imagem neutra `login-system.png` (grafite, sem cor de variante). É configurada **uma vez**, fora
-do `tema`, então não muda ao trocar de variante:
+**Acompanha a variante:** o `tema` põe no bloqueio a imagem `login-<variante>.png` (`kscreenlockerrc`,
+grupos `Greeter` → `Wallpaper` → `org.kde.image` → `General`, chave `Image`).
 
-```fish
-kwriteconfig6 --file kscreenlockerrc --group Greeter --key WallpaperPlugin org.kde.image
-kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image file://$HOME/.local/share/wallpapers/y2k-kde/login-system.png
-```
-
-Pré-visualizar sem bloquear: `/usr/lib/kscreenlocker_greet --testing`. Voltar ao padrão: o segundo
-comando com `--delete` no lugar do valor.
+Pré-visualizar sem bloquear: `/usr/lib/kscreenlocker_greet --testing`. Voltar ao padrão (o próximo
+`tema` aplica de novo):
+`kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image --delete`
 
 ## Menu de aplicativos (`org.y2k.launcher`)
 
