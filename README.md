@@ -148,7 +148,9 @@ segmentado, rolagem fina. O `tema` gera `~/.config/Kvantum/Y2K-<Variante>/` com 
 - **Dependência:** `sudo pacman -S kvantum`.
 - **Ligar:** Configurações do Sistema → Cores e temas → Estilo de aplicativo → **kvantum**. Os apps já
   abertos precisam ser reabertos.
-- **Voltar:** na mesma tela, escolha **Breeze**.
+- **Máquina nova:** o `tema` define `widgetStyle=kvantum` sozinho, se o `kvantummanager` existir.
+- **Voltar:** na mesma tela, escolha **Breeze**. O próximo `tema` liga o kvantum de novo; para ficar no
+  Breeze, remova o bloco do `widgetStyle` no `tema.fish`.
 - **Pré-visualizar sem ligar:** `env QT_STYLE_OVERRIDE=kvantum kvantumpreview -style kvantum`.
 
 Aproximações, por limite do Kvantum: o botão padrão do diálogo tem borda na cor do texto e fundo

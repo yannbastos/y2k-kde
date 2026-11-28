@@ -171,6 +171,10 @@ function tema --description 'Troca a variante do tema y2k-kde'
         sed $troca $base/kvantum/Y2K.kvconfig.in > $kv/Y2K-$id.kvconfig
         kvantummanager --set Y2K-$id >/dev/null 2>&1
         or echo "tema: kvantummanager não aplicou o tema Y2K-$id" >&2
+        # garante o estilo de aplicativo kvantum (numa máquina nova); --notify avisa os apps abertos
+        if test "$(kreadconfig6 --file kdeglobals --group KDE --key widgetStyle)" != kvantum
+            kwriteconfig6 --notify --file kdeglobals --group KDE --key widgetStyle kvantum
+        end
     end
     echo "✓ $id aplicado — janelas novas do Konsole já vêm na variante"
 end
