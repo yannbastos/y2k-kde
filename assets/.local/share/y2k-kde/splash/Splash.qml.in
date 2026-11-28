@@ -1,5 +1,5 @@
 // y2k-kde — MODELO do splash. ~/.local/share/plasma/look-and-feel/org.y2k.splash/ é gerado pelo comando tema.
-// Marcadores preenchidos pela variante: @WALL@ @GRID@ @INK@ @ACCENT@ @NAME@ @STAR@
+// Marcadores preenchidos pela variante: @WALL@ @GRID@ @INK@ @TEXT@ @ACCENT@ @BAR@ @NAME@ @STAR@
 import QtQuick
 
 Rectangle {
@@ -14,6 +14,8 @@ Rectangle {
 
     readonly property color ink: "@INK@"
     readonly property color accent: "@ACCENT@"
+    readonly property color textColor: "@TEXT@"    // textos
+    readonly property color bar: "@BAR@"           // segmentos preenchidos
     readonly property string mono: "Share Tech Mono"
 
     // grade de 1px a cada 48px, cobrindo a tela inteira
@@ -35,7 +37,7 @@ Rectangle {
         scale: Math.min(root.width / 1920, root.height / 1080)
 
         component Plus: Text { text: "+"; color: root.accent; font.family: root.mono; font.pixelSize: 28 }
-        component Mono: Text { color: root.ink; font.family: root.mono; font.pixelSize: 12; font.letterSpacing: 2; textFormat: Text.PlainText }
+        component Mono: Text { color: root.textColor; font.family: root.mono; font.pixelSize: 12; font.letterSpacing: 2; textFormat: Text.PlainText }
 
         Plus { x: 18; y: 10 }
         Plus { anchors.right: parent.right; anchors.rightMargin: 18; y: 10 }
@@ -81,7 +83,7 @@ Rectangle {
             Text {
                 anchors.horizontalCenter: parent.horizontalCenter
                 text: "y2k-kde"
-                color: root.ink
+                color: root.textColor
                 font.family: "Archivo"
                 font.italic: true
                 font.weight: Font.Black
@@ -106,9 +108,9 @@ Rectangle {
                             width: (560 - 23 * 4) / 24
                             height: 22
                             antialiasing: true
-                            color: on ? root.accent : "transparent"
+                            color: on ? root.bar : "transparent"
                             border.width: 1
-                            border.color: on ? root.accent : root.ink
+                            border.color: on ? root.bar : root.ink
                             opacity: on ? 1 : 0.35
                             transform: Matrix4x4 { matrix: Qt.matrix4x4(1, -0.364, 0, 4,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1) }
                         }

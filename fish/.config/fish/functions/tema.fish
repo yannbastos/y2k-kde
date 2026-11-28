@@ -24,6 +24,8 @@ function tema --description 'Troca a variante do tema y2k-kde'
     set -l htext_rgb; set -l hintext_rgb
     # splash: parede, grade (#AARRGGBB), tinta e nome da variante
     set -l wall; set -l grid; set -l ink; set -l nome
+    # splash: cor dos textos e da barra, quando diferentes de ink e accent
+    set -l stext; set -l sbar
     switch $argv[1]
         case steel steel-silver silver
             set slug steel-silver; set id SteelSilver; set star steel_silver; set icons Papirus-Light
@@ -42,6 +44,7 @@ function tema --description 'Troca a variante do tema y2k-kde'
         case red red-eye redeye
             set slug red-eye; set id RedEye; set star red_eye; set icons Papirus-Dark
             set wall '#120607'; set grid '#2E8C3035'; set ink '#8C3035'; set nome 'RED EYE'
+            set stext '#D8CFCB'; set sbar '#E7B362'
             set acc '231;179;98'; set key '217;118;122'; set mut '154;138;134'; set bg '10;4;5'
             set header '#2B0B0C'; set htext '#D8CFCB'; set hinact '#160A0B'; set hintext '#9A8A86'
             set accent '#8C3035'; set seltext '#FFFFFF'; set border '#4D1A1E'; set alert '#E8485F'
@@ -126,9 +129,11 @@ function tema --description 'Troca a variante do tema y2k-kde'
     #     Grava só o ksplashrc: plasma-apply-lookandfeel resetaria o resto do tema.
     set -l sdir ~/.local/share/plasma/look-and-feel/org.y2k.splash
     mkdir -p $sdir/contents/splash
+    test -n "$stext"; or set stext $ink
+    test -n "$sbar"; or set sbar $accent
     cp $base/splash/metadata.json $sdir/metadata.json
     sed -e "s|@WALL@|$wall|g" -e "s|@GRID@|$grid|g" -e "s|@INK@|$ink|g" -e "s|@ACCENT@|$accent|g" \
-        -e "s|@NAME@|$nome|g" -e "s|@STAR@|file://$HOME/.local/share/y2k-kde/y2k-star.svg|g" \
+        -e "s|@NAME@|$nome|g" -e "s|@TEXT@|$stext|g" -e "s|@BAR@|$sbar|g" -e "s|@STAR@|file://$HOME/.local/share/y2k-kde/y2k-star.svg|g" \
         $base/splash/Splash.qml.in > $sdir/contents/splash/Splash.qml
     kwriteconfig6 --file ksplashrc --group KSplash --key Theme org.y2k.splash
     kwriteconfig6 --file ksplashrc --group KSplash --key Engine KSplashQML
