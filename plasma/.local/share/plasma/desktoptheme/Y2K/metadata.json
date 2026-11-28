@@ -6,7 +6,7 @@
             }
         ],
         "Category": "",
-        "Description": "Estilo do Plasma do tema y2k-kde: cantos retos, borda de 1px e marcas '+', seguindo o esquema de cores",
+        "Description": "Estilo do Plasma do tema y2k-kde: cantos chanfrados, borda de 1px e marcas '+', seguindo o esquema de cores",
         "EnabledByDefault": true,
         "Id": "Y2K",
         "License": "LGPL",

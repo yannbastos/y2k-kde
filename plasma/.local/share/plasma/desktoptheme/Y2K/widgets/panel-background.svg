@@ -1,64 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="160" viewBox="0 0 128 160">
   <style type="text/css" id="current-color-scheme">
     .ColorScheme-Text { color:#232629; }
     .ColorScheme-Background { color:#eff0f1; }
     .ColorScheme-Highlight { color:#3daee9; }
   </style>
   <g id="topleft">
-    <rect x="0" y="0" width="8" height="8" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="0" y="0" width="8" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="0" y="1" width="1" height="7" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="2" y="4" width="5" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="4" y="2" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="4" y="5" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
+    <path d="M 6,0 L 12,0 L 12,12 L 0,12 L 0,6 Z" class="ColorScheme-Background" fill="currentColor"/>
+    <path d="M 6,0 L 12,0 L 12,1 L 6.41,1 L 1,6.41 L 1,12 L 0,12 L 0,6 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
+    <rect x="4" y="7" width="7" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="7" y="4" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="7" y="8" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
   </g>
   <g id="top">
-    <rect x="12" y="0" width="32" height="8" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="12" y="0" width="32" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
+    <rect x="16" y="0" width="32" height="12" class="ColorScheme-Background" fill="currentColor"/>
+    <rect x="16" y="0" width="32" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
   </g>
   <g id="topright">
-    <rect x="48" y="0" width="8" height="8" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="48" y="0" width="8" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="55" y="1" width="1" height="7" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="49" y="4" width="5" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="51" y="2" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="51" y="5" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
+    <path d="M 58,0 L 52,0 L 52,12 L 64,12 L 64,6 Z" class="ColorScheme-Background" fill="currentColor"/>
+    <path d="M 58,0 L 52,0 L 52,1 L 57.59,1 L 63,6.41 L 63,12 L 64,12 L 64,6 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
+    <rect x="53" y="7" width="7" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="56" y="4" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="56" y="8" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
   </g>
   <g id="left">
-    <rect x="0" y="12" width="8" height="32" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="0" y="12" width="1" height="32" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
+    <rect x="0" y="16" width="12" height="32" class="ColorScheme-Background" fill="currentColor"/>
+    <rect x="0" y="16" width="1" height="32" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
   </g>
   <g id="center">
-    <rect x="12" y="12" width="32" height="32" class="ColorScheme-Background" fill="currentColor"/>
+    <rect x="16" y="16" width="32" height="32" class="ColorScheme-Background" fill="currentColor"/>
   </g>
   <g id="right">
-    <rect x="48" y="12" width="8" height="32" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="55" y="12" width="1" height="32" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
+    <rect x="52" y="16" width="12" height="32" class="ColorScheme-Background" fill="currentColor"/>
+    <rect x="63" y="16" width="1" height="32" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
   </g>
   <g id="bottomleft">
-    <rect x="0" y="48" width="8" height="8" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="0" y="55" width="8" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="0" y="48" width="1" height="7" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="2" y="51" width="5" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="4" y="49" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="4" y="52" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
+    <path d="M 6,64 L 12,64 L 12,52 L 0,52 L 0,58 Z" class="ColorScheme-Background" fill="currentColor"/>
+    <path d="M 6,64 L 12,64 L 12,63 L 6.41,63 L 1,57.59 L 1,52 L 0,52 L 0,58 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
+    <rect x="4" y="56" width="7" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="7" y="53" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="7" y="57" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
   </g>
   <g id="bottom">
-    <rect x="12" y="48" width="32" height="8" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="12" y="55" width="32" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
+    <rect x="16" y="52" width="32" height="12" class="ColorScheme-Background" fill="currentColor"/>
+    <rect x="16" y="63" width="32" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
   </g>
   <g id="bottomright">
-    <rect x="48" y="48" width="8" height="8" class="ColorScheme-Background" fill="currentColor"/>
-    <rect x="48" y="55" width="8" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="55" y="48" width="1" height="7" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.35"/>
-    <rect x="49" y="51" width="5" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="51" y="49" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
-    <rect x="51" y="52" width="1" height="2" class="ColorScheme-Highlight" fill="currentColor"/>
+    <path d="M 58,64 L 52,64 L 52,52 L 64,52 L 64,58 Z" class="ColorScheme-Background" fill="currentColor"/>
+    <path d="M 58,64 L 52,64 L 52,63 L 57.59,63 L 63,57.59 L 63,52 L 64,52 L 64,58 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.5"/>
+    <rect x="53" y="56" width="7" height="1" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="56" y="53" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
+    <rect x="56" y="57" width="1" height="3" class="ColorScheme-Highlight" fill="currentColor"/>
+  </g>
+  <g id="mask-topleft">
+    <path d="M 6,80 L 12,80 L 12,92 L 0,92 L 0,86 Z" fill="#000000"/>
+  </g>
+  <g id="mask-top">
+    <rect x="16" y="80" width="32" height="12" fill="#000000"/>
+  </g>
+  <g id="mask-topright">
+    <path d="M 58,80 L 52,80 L 52,92 L 64,92 L 64,86 Z" fill="#000000"/>
+  </g>
+  <g id="mask-left">
+    <rect x="0" y="96" width="12" height="32" fill="#000000"/>
+  </g>
+  <g id="mask-center">
+    <rect x="16" y="96" width="32" height="32" fill="#000000"/>
+  </g>
+  <g id="mask-right">
+    <rect x="52" y="96" width="12" height="32" fill="#000000"/>
+  </g>
+  <g id="mask-bottomleft">
+    <path d="M 6,144 L 12,144 L 12,132 L 0,132 L 0,138 Z" fill="#000000"/>
+  </g>
+  <g id="mask-bottom">
+    <rect x="16" y="132" width="32" height="12" fill="#000000"/>
+  </g>
+  <g id="mask-bottomright">
+    <path d="M 58,144 L 52,144 L 52,132 L 64,132 L 64,138 Z" fill="#000000"/>
   </g>
   <rect id="hint-top-margin" x="0" y="-24" width="4" height="4" fill="#ff00ff"/>
-  <rect id="hint-bottom-margin" x="16" y="-24" width="4" height="4" fill="#ff00ff"/>
-  <rect id="hint-left-margin" x="32" y="-24" width="4" height="4" fill="#ff00ff"/>
-  <rect id="hint-right-margin" x="48" y="-24" width="4" height="4" fill="#ff00ff"/>
+  <rect id="hint-bottom-margin" x="20" y="-24" width="4" height="4" fill="#ff00ff"/>
+  <rect id="hint-left-margin" x="40" y="-24" width="12" height="4" fill="#ff00ff"/>
+  <rect id="hint-right-margin" x="60" y="-24" width="12" height="4" fill="#ff00ff"/>
   <rect id="hint-stretch-borders" x="0" y="-32" width="4" height="4" fill="#ff00ff"/>
 </svg>

@@ -67,7 +67,8 @@ A variante ativa fica em `~/.local/state/y2k-kde/current`. Abra um Konsole novo 
 
 ## Estilo do Plasma "Y2K"
 
-Cantos retos, borda de 1px, marcas "+" nos cantos, fundo opaco e linha de acento no topo dos popups.
+Cantos chanfrados de 6px, borda de 1px, marcas "+" de 7px nos cantos, fundo opaco e faixa de acento de 3px no topo
+dos popups. Se o visual não atualizar depois de editar os SVGs: `plasma-apply-desktoptheme default && plasma-apply-desktoptheme Y2K`.
 As cores **não são fixas**: os SVGs usam as classes `ColorScheme-*`, então o estilo segue o esquema
 ativo nas quatro variantes, sem gerar nada. O que não está no pacote vem do Breeze.
 
