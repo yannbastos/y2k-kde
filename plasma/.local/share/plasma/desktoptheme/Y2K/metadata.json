@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "yannbastos"
+            }
+        ],
+        "Category": "",
+        "Description": "Estilo do Plasma do tema y2k-kde: cantos retos, borda de 1px e marcas '+', seguindo o esquema de cores",
+        "EnabledByDefault": true,
+        "Id": "Y2K",
+        "License": "LGPL",
+        "Name": "Y2K",
+        "Version": "0.1",
+        "Website": "https://github.com/yannbastos/y2k-kde"
+    },
+    "X-Plasma-API": "5.0"
+}

@@ -34,6 +34,7 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 | `fonts` | Michroma, Rajdhani, Share Tech Mono, Bebas Neue e Archivo | `~/.local/share/fonts/y2k-kde/` |
 | `wallpapers` | um wallpaper por variante | `~/.local/share/wallpapers/y2k-kde/` |
 | `assets` | **modelos** (Konsole e seu perfil, abas, Aurorae, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
+| `plasma` | estilo do Plasma `Y2K` (painel, popups, widgets, tooltip) | `~/.local/share/plasma/desktoptheme/Y2K/` |
 | `fish` | o comando `tema` | `~/.config/fish/functions/` |
 | `plasmoid` | widgets `org.y2k.hud` (Y2K HUD) e `org.y2k.switcher` (Y2K Variantes) | `~/.local/share/plasma/plasmoids/` |
 
@@ -63,6 +64,19 @@ escuro em Toxic e Red Eye) e gera:
 | `~/.local/share/konsole/y2k-tabs.qss` | `assets/.local/share/y2k-kde/konsole-tabs.qss.in` |
 
 A variante ativa fica em `~/.local/state/y2k-kde/current`. Abra um Konsole novo para ver o terminal.
+
+## Estilo do Plasma "Y2K"
+
+Cantos retos, borda de 1px, marcas "+" nos cantos, fundo opaco e linha de acento no topo dos popups.
+As cores **não são fixas**: os SVGs usam as classes `ColorScheme-*`, então o estilo segue o esquema
+ativo nas quatro variantes, sem gerar nada. O que não está no pacote vem do Breeze.
+
+```fish
+plasma-apply-desktoptheme Y2K       # aplicar (o `tema` já faz isso se for preciso)
+plasma-apply-desktoptheme default   # voltar ao Breeze
+```
+
+O próximo `tema` aplica o `Y2K` de novo.
 
 ## Perfil do Konsole
 
@@ -107,8 +121,8 @@ Os comandos abaixo são para o fish.
 git clone https://github.com/yannbastos/y2k-kde.git ~/projetos/y2k-kde
 cd ~/projetos/y2k-kde
 # cria os destinos antes, para o stow não linkar pastas inteiras
-mkdir -p ~/.config/fastfetch ~/.config/fish/functions ~/.local/share/{color-schemes,konsole,wallpapers/y2k-kde,y2k-kde,plasma/plasmoids,fonts/y2k-kde}
-stow -t ~ colors konsole fastfetch fonts wallpapers assets fish plasmoid
+mkdir -p ~/.config/fastfetch ~/.config/fish/functions ~/.local/share/{color-schemes,konsole,wallpapers/y2k-kde,y2k-kde,plasma/plasmoids,plasma/desktoptheme,fonts/y2k-kde}
+stow -t ~ colors konsole fastfetch fonts wallpapers assets fish plasmoid plasma
 fc-cache -f                                                                                # registra as fontes
 kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Y2K.profile    # perfil padrão do Konsole
 tema steel                                                                                 # gera os arquivos e aplica
@@ -118,7 +132,7 @@ tema steel                                                                      
 Para o prompt, adicione no fim do `~/.config/fish/config.fish`: `starship init fish | source`.
 
 Se já existir um arquivo real com o mesmo nome, o Stow não sobrescreve: mova-o antes.
-Para desfazer os links: `stow -D -t ~ colors konsole fastfetch fonts wallpapers assets fish plasmoid`.
+Para desfazer os links: `stow -D -t ~ colors konsole fastfetch fonts wallpapers assets fish plasmoid plasma`.
 Os três arquivos gerados continuam na home.
 
 ## Depois do stow

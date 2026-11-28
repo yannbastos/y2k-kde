@@ -111,5 +111,10 @@ function tema --description 'Troca a variante do tema y2k-kde'
     mkdir -p (dirname $state)
     echo $slug > $state
 
+    # 9. Estilo do Plasma Y2K (segue o esquema de cores; só aplica se ainda não for o atual)
+    if test "$(kreadconfig6 --file plasmarc --group Theme --key name)" != Y2K
+        plasma-apply-desktoptheme Y2K >/dev/null
+    end
+
     echo "✓ $id aplicado — janelas novas do Konsole já vêm na variante"
 end
