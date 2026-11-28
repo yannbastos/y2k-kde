@@ -33,7 +33,7 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 | `fastfetch` | logo `y2k-eye.txt` | `~/.config/fastfetch/` |
 | `fonts` | Michroma, Rajdhani, Share Tech Mono, Bebas Neue e Archivo | `~/.local/share/fonts/y2k-kde/` |
 | `wallpapers` | um wallpaper por variante | `~/.local/share/wallpapers/y2k-kde/` |
-| `assets` | **modelos** (Konsole, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
+| `assets` | **modelos** (Konsole, abas do Konsole, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
 | `fish` | o comando `tema` | `~/.config/fish/functions/` |
 | `plasmoid` | widgets `org.y2k.hud` (Y2K HUD) e `org.y2k.switcher` (Y2K Variantes) | `~/.local/share/plasma/plasmoids/` |
 
@@ -58,8 +58,26 @@ escuro em Toxic e Red Eye) e gera:
 | `~/.config/starship.toml` | `assets/.local/share/y2k-kde/starship.base.toml` |
 | `~/.config/fastfetch/config.jsonc` | `assets/.local/share/y2k-kde/fastfetch.base.jsonc` |
 | `~/.local/share/konsole/Y2KCurrent.colorscheme` | `assets/.local/share/y2k-kde/konsole/<variante>.colorscheme.in` |
+| `~/.local/share/konsole/y2k-tabs.qss` | `assets/.local/share/y2k-kde/konsole-tabs.qss.in` |
 
 A variante ativa fica em `~/.local/state/y2k-kde/current`. Abra um Konsole novo para ver o terminal.
+
+## Abas angulares do Konsole
+
+O Konsole usa a folha de estilo `y2k-tabs.qss`, gerada pelo `tema` nas cores da variante. Para ligar
+(uma vez só):
+
+```fish
+kwriteconfig6 --file konsolerc --group TabBar --key TabBarUseUserStyleSheet --type bool true
+kwriteconfig6 --file konsolerc --group TabBar --key TabBarUserStyleSheetFile "file://$HOME/.local/share/konsole/y2k-tabs.qss"
+```
+
+A barra de abas só aparece com duas ou mais abas (padrão do Konsole). Depois de trocar de variante,
+abra uma janela nova.
+
+**Barra de ferramentas:** o estado dela fica num campo binário do `konsolestaterc`, então esconda
+pela interface: botão direito na barra → desmarque as barras mostradas. Para uma única execução,
+existe `konsole --hide-toolbars`.
 
 ## Instalação numa máquina nova
 
@@ -75,6 +93,7 @@ stow -t ~ colors konsole fastfetch fonts wallpapers assets fish plasmoid
 fc-cache -f                                                                                # registra as fontes
 kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Y2K.profile    # perfil padrão do Konsole
 tema steel                                                                                 # gera os arquivos e aplica
+# depois, ligue a folha de estilo das abas (ver "Abas angulares do Konsole")
 ```
 
 Para o prompt, adicione no fim do `~/.config/fish/config.fish`: `starship init fish | source`.

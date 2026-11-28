@@ -1,0 +1,27 @@
+/* y2k-kde — MODELO da folha de estilo das abas do Konsole.
+   ~/.local/share/konsole/y2k-tabs.qss é gerado pelo script "tema" a partir deste arquivo.
+   Marcadores (R,G,B): @ACC@ acento, @MUT@ texto apagado, @BG@ fundo do terminal. */
+QTabBar {
+    background: rgb(@BG@);
+}
+QTabBar::tab {
+    font-family: "Share Tech Mono";
+    font-size: 11pt;
+    padding: 3px 18px;
+    margin: 4px 2px 0 0;
+    min-width: 90px;
+    border: 1px solid rgb(@MUT@);
+    border-bottom: none;
+    border-radius: 0;
+    background: rgb(@BG@);
+    color: rgb(@MUT@);
+}
+QTabBar::tab:selected {
+    background: rgb(@ACC@);
+    border-color: rgb(@ACC@);
+    color: rgb(@BG@);
+}
+QTabBar::tab:hover:!selected {
+    color: rgb(@ACC@);
+    border-color: rgb(@ACC@);
+}

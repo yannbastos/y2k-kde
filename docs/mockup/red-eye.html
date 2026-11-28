@@ -9,7 +9,7 @@
 body{margin:0;background:#000;display:flex;justify-content:center}
 button{font-family:inherit;cursor:pointer}
 body[data-v="steel"]{--wall:#D3DCE6;--grid:rgba(27,34,38,0.08);--wallInk:#1B2226;--window:#E2E9F0;--view:#F4F7FA;--viewAlt:#E2E9F0;--button:#BECAD6;--header:#A8B6C6;--hText:#1B2226;--text:#1B2226;--muted:#56626C;--accent:#5797B5;--link:#2E6E8E;--alert:#C8102E;--sealFg:#FFFFFF;--selText:#1B2226;--border:#9AA8B8;--tBg:#161C21;--tFg:#C8D2DC;--tKey:#77A9AC;--tAcc:#5797B5;--tMuted:#8794A0;--tip:#1B2226;--tipText:#E2E9F0;--b0:#1B2226;--b1:#C8102E;--b2:#39A86A;--b3:#D6A03C;--b4:#5797B5;--b5:#9678C8;--b6:#77A9AC;--b7:#C8D2DC}
-body[data-v="toxic"]{--wall:#090A07;--grid:rgba(168,194,74,0.10);--wallInk:#A8C24A;--window:#12160C;--view:#0B0E07;--viewAlt:#1A2010;--button:#222A15;--header:#1A2010;--hText:#DCE0C8;--text:#DCE0C8;--muted:#9AA08A;--accent:#A8C24A;--link:#CFDB70;--alert:#CFDB70;--sealFg:#0E1208;--selText:#0E1208;--border:#34401D;--tBg:#060805;--tFg:#DCE0C8;--tKey:#CFDB70;--tAcc:#A8C24A;--tMuted:#8E957C;--tip:#DCE0C8;--tipText:#0B0E07;--b0:#1A2010;--b1:#E8485F;--b2:#A8C24A;--b3:#E7B362;--b4:#5797B5;--b5:#9678C8;--b6:#CFDB70;--b7:#DCE0C8}
+body[data-v="toxic"]{--wall:#090A07;--grid:rgba(123,209,58,0.10);--wallInk:#7BD13A;--window:#12160C;--view:#0B0E07;--viewAlt:#1A2010;--button:#222A15;--header:#1A2010;--hText:#DCE0C8;--text:#DCE0C8;--muted:#9AA08A;--accent:#7BD13A;--link:#CFDB70;--alert:#CFDB70;--sealFg:#0E1208;--selText:#0E1208;--border:#34401D;--tBg:#060805;--tFg:#DCE0C8;--tKey:#CFDB70;--tAcc:#7BD13A;--tMuted:#8E957C;--tip:#DCE0C8;--tipText:#0B0E07;--b0:#1A2010;--b1:#E8485F;--b2:#7BD13A;--b3:#E7B362;--b4:#5797B5;--b5:#9678C8;--b6:#CFDB70;--b7:#DCE0C8}
 body[data-v="redeye"]{--wall:#120607;--grid:rgba(140,48,53,0.18);--wallInk:#8C3035;--window:#160A0B;--view:#0D0607;--viewAlt:#241012;--button:#2B1416;--header:#2B0B0C;--hText:#D8CFCB;--text:#D8CFCB;--muted:#A0908C;--accent:#8C3035;--link:#E7B362;--alert:#E7B362;--sealFg:#1E0606;--selText:#FFFFFF;--border:#4D1A1E;--tBg:#0A0405;--tFg:#D8CFCB;--tKey:#D9767A;--tAcc:#E7B362;--tMuted:#9A8A86;--tip:#D8CFCB;--tipText:#120607;--b0:#2B0B0C;--b1:#C8102E;--b2:#8C3035;--b3:#E7B362;--b4:#8FB8E8;--b5:#9678C8;--b6:#D9767A;--b7:#D8CFCB}
 body[data-v="millennium"]{--wall:#E8DCC4;--grid:rgba(19,18,17,0.08);--wallInk:#2440C8;--window:#EFE5D2;--view:#F7F1E5;--viewAlt:#E8DCC4;--button:#DDD0B8;--header:#131211;--hText:#EFE5D2;--text:#131211;--muted:#5E5A52;--accent:#2440C8;--link:#1F3FB8;--alert:#E2562B;--sealFg:#131211;--selText:#FFFFFF;--border:#BFB29A;--tBg:#0E1220;--tFg:#E8DCC4;--tKey:#B9C4F5;--tAcc:#6E86F0;--tMuted:#8C93AE;--tip:#131211;--tipText:#EFE5D2;--b0:#131211;--b1:#C8102E;--b2:#39A86A;--b3:#E2562B;--b4:#2440C8;--b5:#7A5CC8;--b6:#5FB8C8;--b7:#E8DCC4}
 </style>
@@ -18,37 +18,71 @@ body[data-v="millennium"]{--wall:#E8DCC4;--grid:rgba(19,18,17,0.08);--wallInk:#2
 <!-- Mockup de referência do tema y2k-kde. Fonte de verdade visual para aplicar no KDE. Modelo de mockup: uma cópia por tema, cada uma evolui separada. -->
 <div style="position: relative; width: 1440px; height: 900px; overflow: hidden; font-family: 'Rajdhani', sans-serif; font-size: 15px; font-weight: 500; background-color: var(--wall); background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 48px 48px; color: var(--text)">
 
-<div aria-hidden="true" style="position: absolute; left: 40px; bottom: 70px; font-family: 'Michroma', sans-serif; font-size: 150px; line-height: 1; color: transparent; -webkit-text-stroke: 1.5px var(--wallInk); opacity: 0.35; letter-spacing: -4px">Y2K-KDE</div>
-<div style="position: absolute; left: 48px; top: 36px; font-family: 'Bebas Neue', sans-serif; font-size: 30px; letter-spacing: 3px; color: var(--wallInk)">WHAT YOU SEE IS WHAT YOU RUN</div>
-<div style="position: absolute; left: 48px; top: 72px; font-family: 'Share Tech Mono', monospace; font-size: 12px; color: var(--wallInk); opacity: 0.8">SCPH-50001 · NITRO ANV15-51 · CACHYOS · <span class="vup">STEEL SILVER</span></div>
+<div aria-hidden="true" style="position: absolute; left: -200px; right: -200px; bottom: -40px; height: 360px; background-image: linear-gradient(var(--wallInk) 1px, transparent 1px), linear-gradient(90deg, var(--wallInk) 1px, transparent 1px); background-size: 64px 40px; opacity: 0.22; transform: perspective(520px) rotateX(62deg); transform-origin: bottom"></div>
 
-<section aria-label="KRunner" style="position: absolute; left: 470px; top: 28px; width: 500px; background: var(--window); border: 1px solid var(--border); border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); z-index: 5">
+<pre aria-hidden="true" style="position: absolute; left: 1000px; top: 34px; margin: 0; font-family: 'Share Tech Mono', monospace; font-size: 10px; line-height: 1.45; color: var(--wallInk); opacity: 0.4">[General]
+ColorScheme=RedEye
+Name=Red Eye
+
+[Colors:Selection]
+BackgroundNormal=140,48,53
+ForegroundNormal=255,255,255
+DecorationFocus=140,48,53
+
+[Colors:Header]
+BackgroundNormal=43,11,12
+
+# ~/projetos/y2k-kde
+$ stow -t ~ colors konsole fastfetch
+$ plasma-apply-colorscheme RedEye
+✓ Red Eye aplicado
+$ git commit -m "feat: tema RedEye"
+[main 2919e84] 1 file changed</pre>
+
+<svg aria-hidden="true" width="120" height="120" viewBox="0 0 100 100" style="position: absolute; left: 862px; top: 214px"><defs><linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="0.45" stop-color="#8E98A3"></stop><stop offset="0.55" stop-color="#2B3036"></stop><stop offset="1" stop-color="#E6EAEE"></stop></linearGradient></defs><path d="M50 0 C54 38 62 46 100 50 C62 54 54 62 50 100 C46 62 38 54 0 50 C38 46 46 38 50 0Z" fill="url(#chrome)" stroke="var(--wallInk)" stroke-width="0.6"></path></svg>
+
+<div aria-hidden="true" style="position: absolute; left: 36px; bottom: 74px; font-family: 'Archivo', sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 132px; line-height: 1; letter-spacing: -4px; color: var(--wallInk); opacity: 0.85">y2k-kde</div>
+
+<div style="position: absolute; left: 48px; top: 34px; display: flex; gap: 10px">
+<span style="padding: 3px 16px; border: 1px solid var(--wallInk); transform: skewX(-20deg); color: var(--wallInk); font-family: 'Share Tech Mono', monospace; font-size: 12px; letter-spacing: 2px"><span style="display: inline-block; transform: skewX(20deg)">WHEREVER</span></span>
+<span style="padding: 3px 16px; border: 1px solid var(--wallInk); transform: skewX(-20deg); color: var(--wallInk); font-family: 'Share Tech Mono', monospace; font-size: 12px; letter-spacing: 2px"><span style="display: inline-block; transform: skewX(20deg)">WHENEVER</span></span>
+<span style="padding: 3px 16px; background: var(--wallInk); transform: skewX(-20deg); color: var(--wall); font-family: 'Share Tech Mono', monospace; font-size: 12px; letter-spacing: 2px"><span style="display: inline-block; transform: skewX(20deg)">RED EYE</span></span>
+</div>
+<div style="position: absolute; left: 48px; top: 70px; font-family: 'Share Tech Mono', monospace; font-size: 12px; color: var(--wallInk); opacity: 0.85">SCPH-50001 · NITRO ANV15-51 · CACHYOS · ▶ 002 · 2000-01-01 00:00:00</div>
+
+<section aria-label="KRunner" style="position: absolute; left: 470px; top: 28px; width: 500px; background: var(--window); border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,0.35); z-index: 5">
+<span aria-hidden="true" style="position: absolute; left: -7px; top: -11px; font-family: 'Share Tech Mono', monospace; font-size: 16px; color: var(--text)">+</span>
+<span aria-hidden="true" style="position: absolute; right: -7px; bottom: -11px; font-family: 'Share Tech Mono', monospace; font-size: 16px; color: var(--text)">+</span>
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--header); color: var(--hText); font-family: 'Share Tech Mono', monospace; font-size: 11px; letter-spacing: 2px">
+<span style="padding: 1px 10px; border: 1px solid var(--hText); transform: skewX(-20deg)"><span style="display: inline-block; transform: skewX(20deg)">QUERY // 01</span></span>
+<span style="margin-left: auto">ALT+ESPAÇO · 00:02:45</span>
+</div>
 <div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--border)">
-<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
-<span style="font-size: 17px; font-weight: 600">konsole</span>
-<span style="margin-left: auto; font-family: 'Share Tech Mono', monospace; font-size: 12px; color: var(--muted)">ALT+ESPAÇO</span>
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.5"><circle cx="12" cy="12" r="7"></circle><path d="M12 1v6M12 17v6M1 12h6M17 12h6"></path></svg>
+<span style="font-size: 18px; font-weight: 700">konsole</span>
+<span style="display: inline-block; width: 8px; height: 18px; background: var(--accent)"></span>
 </div>
 <div style="display: flex; flex-direction: column; padding: 6px">
-<div style="display: flex; justify-content: space-between; padding: 8px 10px; border-radius: 3px; background: var(--accent); color: var(--selText); font-weight: 700"><span>Konsole</span><span style="font-weight: 500">Terminal</span></div>
-<div style="display: flex; justify-content: space-between; padding: 8px 10px"><span>Kate</span><span style="color: var(--muted)">Editor de texto</span></div>
-<div style="display: flex; justify-content: space-between; padding: 8px 10px"><span>Configurações do Sistema</span><span style="color: var(--muted)">Sistema</span></div>
+<div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; padding: 8px 10px; background: var(--accent); color: var(--selText); font-weight: 700"><span style="font-family: 'Share Tech Mono', monospace">▶ 01</span><span>Konsole</span><span style="font-weight: 500">Terminal</span></div>
+<div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; padding: 8px 10px"><span style="font-family: 'Share Tech Mono', monospace; color: var(--muted)">02</span><span>Kate</span><span style="color: var(--muted)">Editor de texto</span></div>
+<div style="display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; padding: 8px 10px"><span style="font-family: 'Share Tech Mono', monospace; color: var(--muted)">03</span><span>Configurações do Sistema</span><span style="color: var(--muted)">Sistema</span></div>
 </div>
 </section>
 
-<section aria-label="Dolphin" style="position: absolute; left: 60px; top: 210px; width: 780px; height: 450px; display: flex; flex-direction: column; background: var(--window); border: 1px solid var(--border); border-radius: 4px; box-shadow: 0 14px 36px rgba(0,0,0,0.3); overflow: hidden">
+<section aria-label="Dolphin" style="position: absolute; left: 60px; top: 210px; width: 780px; height: 450px; display: flex; flex-direction: column; background: var(--window); border: 1px solid var(--border); box-shadow: 0 14px 36px rgba(0,0,0,0.3); overflow: hidden">
 <div style="display: flex; align-items: center; height: 34px; padding: 0 12px; background: var(--header); color: var(--hText); font-family: 'Michroma', sans-serif; font-size: 11px; letter-spacing: 1px">
 <span>y2k-kde — Dolphin</span>
 <span style="margin-left: auto; display: flex; gap: 12px; font-family: 'Share Tech Mono', monospace; font-size: 14px"><span>_</span><span>□</span><span>×</span></span>
 </div>
 <div style="display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--header); border-bottom: 1px solid var(--border)">
-<button type="button" style="padding: 5px 12px; border: 1px solid var(--border); border-radius: 3px; background: var(--button); color: var(--text); font-weight: 600">‹ Voltar</button>
-<button type="button" style="padding: 5px 12px; border: 1px solid var(--border); border-radius: 3px; background: var(--button); color: var(--text); font-weight: 600">Exibir</button>
-<div style="flex: 1; padding: 5px 10px; border: 1px solid var(--border); border-radius: 3px; background: var(--view); font-family: 'Share Tech Mono', monospace; font-size: 13px">/home/yannfb/projetos/y2k-kde</div>
+<button type="button" style="padding: 5px 12px; border: 1px solid var(--border); background: var(--button); color: var(--text); font-weight: 600">‹ Voltar</button>
+<button type="button" style="padding: 5px 12px; border: 1px solid var(--border); background: var(--button); color: var(--text); font-weight: 600">Exibir</button>
+<div style="flex: 1; padding: 5px 10px; border: 1px solid var(--border); background: var(--view); font-family: 'Share Tech Mono', monospace; font-size: 13px">/home/yannfb/projetos/y2k-kde</div>
 </div>
 <div style="flex: 1; display: flex; min-height: 0">
 <nav aria-label="Locais" style="width: 170px; padding: 12px 8px; display: flex; flex-direction: column; gap: 2px; background: var(--window); border-right: 1px solid var(--border)">
 <span style="padding: 0 8px 6px; font-family: 'Share Tech Mono', monospace; font-size: 11px; color: var(--muted)">LOCAIS</span>
-<span style="padding: 6px 8px; border-radius: 3px; background: transparent; color: var(--text); font-weight: 600">Início</span><span style="padding: 6px 8px; border-radius: 3px; background: transparent; color: var(--text); font-weight: 600">Documentos</span><span style="padding: 6px 8px; border-radius: 3px; background: transparent; color: var(--text); font-weight: 600">Downloads</span><span style="padding: 6px 8px; border-radius: 3px; background: var(--viewAlt); color: var(--text); font-weight: 600">projetos</span><span style="padding: 6px 8px; border-radius: 3px; background: transparent; color: var(--text); font-weight: 600">00-dev</span>
+<span style="padding: 6px 8px; background: transparent; color: var(--text); font-weight: 600">Início</span><span style="padding: 6px 8px; background: transparent; color: var(--text); font-weight: 600">Documentos</span><span style="padding: 6px 8px; background: transparent; color: var(--text); font-weight: 600">Downloads</span><span style="padding: 6px 8px; background: var(--viewAlt); color: var(--text); font-weight: 600">projetos</span><span style="padding: 6px 8px; background: transparent; color: var(--text); font-weight: 600">00-dev</span>
 </nav>
 <div style="flex: 1; display: flex; flex-direction: column; background: var(--view)">
 <div style="display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr) minmax(0, 1.4fr); padding: 6px 14px; border-bottom: 1px solid var(--border); font-family: 'Share Tech Mono', monospace; font-size: 12px; color: var(--muted)"><span>NOME</span><span>TAMANHO</span><span>MODIFICADO</span></div>
@@ -82,24 +116,29 @@ body[data-v="millennium"]{--wall:#E8DCC4;--grid:rgba(19,18,17,0.08);--wallInk:#2
 <div style="padding: 5px 14px; background: var(--window); border-top: 1px solid var(--border); font-size: 13px; color: var(--muted)">6 itens · 1 selecionado · <a href="#" style="color: var(--link)">github.com/yannbastos/y2k-kde</a></div>
 </section>
 
-<div role="tooltip" style="position: absolute; left: 150px; top: 282px; padding: 5px 9px; border-radius: 3px; background: var(--tip); color: var(--tipText); font-family: 'Share Tech Mono', monospace; font-size: 12px; z-index: 4">ALT+← · VOLTAR</div>
+<div role="tooltip" style="position: absolute; left: 150px; top: 282px; padding: 4px 14px; background: var(--tip); color: var(--tipText); font-family: 'Share Tech Mono', monospace; font-size: 12px; transform: skewX(-20deg); z-index: 4"><span style="display: inline-block; transform: skewX(20deg)">ALT+← · VOLTAR</span></div>
 
-<section aria-label="Konsole" style="position: absolute; left: 680px; top: 372px; width: 590px; height: 448px; display: flex; flex-direction: column; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,0.45); overflow: hidden; z-index: 3; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px))">
+<section aria-label="Konsole" style="position: absolute; left: 669px; top: 370px; width: 570px; height: 448px; display: flex; flex-direction: column; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,0.45); overflow: hidden; z-index: 3; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px))">
 <div style="display: flex; align-items: stretch; height: 30px; background: var(--header); color: var(--hText)">
 <span style="width: 8px; background: var(--accent)"></span>
 <span style="display: flex; align-items: center; padding: 0 12px; font-family: 'Michroma', sans-serif; font-size: 10px; letter-spacing: 2px">KONSOLE // TTY-01</span>
 <span style="margin-left: auto; display: flex; align-items: center; padding: 0 22px 0 12px; font-family: 'Share Tech Mono', monospace; font-size: 12px; letter-spacing: 1px">SESSION 01 · ×</span>
 </div>
-<div style="display: flex; gap: 2px; padding: 0 0 0 10px; background: var(--tBg); border-bottom: 1px solid var(--tAcc)">
-<span style="padding: 5px 14px; background: var(--tAcc); color: var(--tBg); font-family: 'Share Tech Mono', monospace; font-size: 12px; clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 0 100%)">01 · FISH</span>
-<span style="padding: 5px 14px; color: var(--tMuted); font-family: 'Share Tech Mono', monospace; font-size: 12px">02 · CLAUDE</span>
+<div style="display: flex; gap: 4px; padding: 0 0 0 10px; background: var(--tBg); border-bottom: 1px solid var(--tAcc)">
+<span style="padding: 5px 16px; background: var(--tAcc); color: var(--tBg); font-family: 'Share Tech Mono', monospace; font-size: 12px; transform: skewX(-20deg)"><span style="display: inline-block; transform: skewX(20deg)">01 · FISH</span></span>
+<span style="padding: 5px 16px; color: var(--tMuted); font-family: 'Share Tech Mono', monospace; font-size: 12px">02 · CLAUDE</span>
 </div>
 <div style="position: relative; flex: 1; padding: 12px 16px; background-color: var(--tBg); background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.03) 0 1px, transparent 1px 3px); color: var(--tFg); font-family: 'Share Tech Mono', monospace; font-size: 13px; line-height: 1.5; overflow: hidden">
 <div aria-hidden="true" style="position: absolute; right: -6px; bottom: -28px; font-family: 'Bebas Neue', sans-serif; font-size: 190px; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--tAcc); opacity: 0.18">18</div>
-<div style="display: flex; align-items: center; gap: 0"><span style="color: var(--tMuted)">┌─</span><span style="padding: 0 6px; background: var(--tAcc); color: var(--tBg)">SLUS-Y2K</span><span style="color: var(--tMuted)">──</span><span style="color: var(--tKey)">[ ~/projetos/y2k-kde ]</span><span style="color: var(--tMuted)">──</span><span style="padding: 0 6px; border: 1px solid var(--tKey); color: var(--tKey)">main</span><span style="margin-left: auto; color: var(--tMuted)">20:35:12</span></div>
+<div style="display: flex; align-items: center"><span style="color: var(--tMuted)">┌─</span><span style="padding: 0 6px; background: var(--tAcc); color: var(--tBg)">SLUS-Y2K</span><span style="color: var(--tMuted)">──</span><span style="color: var(--tKey)">[ ~/projetos/y2k-kde ]</span><span style="color: var(--tMuted)">──</span><span style="padding: 0 6px; border: 1px solid var(--tKey); color: var(--tKey)">main</span><span style="margin-left: auto; color: var(--tMuted)">20:35:12</span></div>
 <div><span style="color: var(--tMuted)">└─</span><span style="color: var(--tAcc)">▶</span> fastfetch</div>
-<div style="position: relative; margin-top: 10px; border: 1px solid var(--tMuted); padding: 14px 12px 10px">
-<span style="position: absolute; top: -9px; left: 10px; padding: 0 6px; background: var(--tBg); color: var(--tAcc); letter-spacing: 2px">SYSTEM SPEC // NTSC-U</span>
+<div style="position: relative; margin-top: 12px; border: 1px solid var(--tMuted); padding: 16px 12px 10px">
+<span aria-hidden="true" style="position: absolute; left: -5px; top: -11px; color: var(--tAcc)">+</span>
+<span aria-hidden="true" style="position: absolute; right: -5px; top: -11px; color: var(--tAcc)">+</span>
+<span aria-hidden="true" style="position: absolute; left: -5px; bottom: -11px; color: var(--tAcc)">+</span>
+<span aria-hidden="true" style="position: absolute; right: -5px; bottom: -11px; color: var(--tAcc)">+</span>
+<span style="position: absolute; top: -10px; left: 14px; padding: 0 12px; background: var(--tAcc); color: var(--tBg); letter-spacing: 2px; font-size: 11px; transform: skewX(-20deg)"><span style="display: inline-block; transform: skewX(20deg)">SYSTEM SPEC</span></span>
+<span style="position: absolute; top: -10px; left: 140px; padding: 0 12px; background: var(--tBg); border: 1px solid var(--tMuted); color: var(--tMuted); letter-spacing: 2px; font-size: 11px; transform: skewX(-20deg)"><span style="display: inline-block; transform: skewX(20deg)">NTSC-U</span></span>
 <div style="display: flex; gap: 18px">
 <pre aria-hidden="true" style="margin: 0; font-family: 'Share Tech Mono', monospace; font-size: 12px; line-height: 1.25; color: var(--tAcc)">   .-""""""-.
   /  .----.  \
@@ -113,39 +152,66 @@ body[data-v="millennium"]{--wall:#E8DCC4;--grid:rgba(19,18,17,0.08);--wallInk:#2
 <div style="display: flex; gap: 8px"><span style="width: 62px; color: var(--tKey)">HOST</span><span style="color: var(--tMuted)">▸</span><span>yannfb@yann-note-cachy</span></div><div style="display: flex; gap: 8px"><span style="width: 62px; color: var(--tKey)">OS</span><span style="color: var(--tMuted)">▸</span><span>CachyOS x86_64</span></div><div style="display: flex; gap: 8px"><span style="width: 62px; color: var(--tKey)">KERNEL</span><span style="color: var(--tMuted)">▸</span><span>7.3.6-3-cachyos</span></div><div style="display: flex; gap: 8px"><span style="width: 62px; color: var(--tKey)">DE</span><span style="color: var(--tMuted)">▸</span><span>KDE Plasma 6.8.3</span></div><div style="display: flex; gap: 8px"><span style="width: 62px; color: var(--tKey)">SHELL</span><span style="color: var(--tMuted)">▸</span><span>fish 4.9.3</span></div><div style="display: flex; gap: 8px"><span style="width: 62px; color: var(--tKey)">THEME</span><span style="color: var(--tMuted)">▸</span><span><span class="vname">Steel Silver</span></span></div><div style="display: flex; gap: 8px"><span style="width: 62px; color: var(--tKey)">GPU</span><span style="color: var(--tMuted)">▸</span><span>RTX 3050 6GB</span></div>
 </div>
 </div>
-<div style="display: flex; align-items: center; gap: 10px; margin-top: 10px"><span style="color: var(--tMuted)">PALETTE</span><span style="display: flex"><span style="width: 26px; height: 12px; background: var(--b0)"></span><span style="width: 26px; height: 12px; background: var(--b1)"></span><span style="width: 26px; height: 12px; background: var(--b2)"></span><span style="width: 26px; height: 12px; background: var(--b3)"></span><span style="width: 26px; height: 12px; background: var(--b4)"></span><span style="width: 26px; height: 12px; background: var(--b5)"></span><span style="width: 26px; height: 12px; background: var(--b6)"></span><span style="width: 26px; height: 12px; background: var(--b7)"></span></span></div>
+<div style="display: flex; align-items: center; gap: 10px; margin-top: 10px"><span style="color: var(--tMuted)">PALETTE</span><span style="display: flex"><span style="width: 24px; height: 12px; background: var(--b0)"></span><span style="width: 24px; height: 12px; background: var(--b1)"></span><span style="width: 24px; height: 12px; background: var(--b2)"></span><span style="width: 24px; height: 12px; background: var(--b3)"></span><span style="width: 24px; height: 12px; background: var(--b4)"></span><span style="width: 24px; height: 12px; background: var(--b5)"></span><span style="width: 24px; height: 12px; background: var(--b6)"></span><span style="width: 24px; height: 12px; background: var(--b7)"></span></span><span style="margin-left: auto; color: var(--tMuted)">▶ 002 · 00:02:45 ✦</span></div>
 </div>
-<div style="margin-top: 12px; display: flex; align-items: center"><span style="color: var(--tMuted)">┌─</span><span style="padding: 0 6px; background: var(--tAcc); color: var(--tBg)">SLUS-Y2K</span><span style="color: var(--tMuted)">──</span><span style="color: var(--tKey)">[ ~/projetos/y2k-kde ]</span></div>
+<div style="margin-top: 14px; display: flex; align-items: center"><span style="color: var(--tMuted)">┌─</span><span style="padding: 0 6px; background: var(--tAcc); color: var(--tBg)">SLUS-Y2K</span><span style="color: var(--tMuted)">──</span><span style="color: var(--tKey)">[ ~/projetos/y2k-kde ]</span></div>
 <div><span style="color: var(--tMuted)">└─</span><span style="color: var(--tAcc)">▶</span> <span style="display: inline-block; width: 8px; height: 15px; vertical-align: -2px; background: var(--tAcc)"></span></div>
 <div style="position: absolute; left: 16px; bottom: 8px; color: var(--tMuted); font-size: 11px; letter-spacing: 2px">READY // PRESS START</div>
 </div>
 </section>
 
-<aside aria-label="HUD do sistema" style="position: absolute; right: 36px; top: 110px; width: 118px; height: 660px; display: flex; flex-direction: column; background: var(--window); border: 1px solid var(--border); border-radius: 4px; overflow: hidden">
-<div style="display: flex; align-items: center; justify-content: space-between; padding: 8px; background: var(--header); color: var(--hText)">
-<span style="font-family: 'Michroma', sans-serif; font-size: 10px">Y2K</span>
-<span style="width: 26px; height: 26px; display: grid; place-items: center; background: var(--alert); color: var(--sealFg); font-family: 'Bebas Neue', sans-serif; font-size: 18px">18</span>
+<aside aria-label="HUD do sistema" style="position: absolute; right: 30px; top: 30px; width: 150px; height: 790px; display: flex; flex-direction: column; gap: 8px; font-family: 'Share Tech Mono', monospace; font-size: 11px; color: var(--text)">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: -11px; font-size: 16px; color: var(--wallInk)">+</span>
+<span aria-hidden="true" style="position: absolute; right: -6px; bottom: -11px; font-size: 16px; color: var(--wallInk)">+</span>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 8px; background: var(--header); color: var(--hText); letter-spacing: 2px"><span>SYS // MON</span><span style="width: 22px; height: 22px; display: grid; place-items: center; background: var(--alert); color: var(--sealFg); font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 0">18</span></div>
+<div style="padding: 10px 8px; background: var(--window); border: 1px solid var(--border); display: flex; flex-direction: column; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="80" height="80" viewBox="0 0 100 100" fill="none" stroke="var(--text)" stroke-width="1"><circle cx="50" cy="50" r="34" stroke-dasharray="2 4"></circle><circle cx="50" cy="50" r="18"></circle><path d="M50 4v24M50 72v24M4 50h24M72 50h24"></path><path d="M50 40 C51 48 52 49 60 50 C52 51 51 52 50 60 C49 52 48 51 40 50 C48 49 49 48 50 40Z" fill="var(--accent)" stroke="none"></path></svg>
+<span style="color: var(--muted)">NITRO-01 · SECTOR 07</span>
 </div>
-<div style="flex: 1; display: flex; gap: 8px; padding: 10px 8px; min-height: 0">
-<div style="writing-mode: vertical-rl; transform: rotate(180deg); font-family: 'Michroma', sans-serif; font-size: 15px; letter-spacing: 2px; color: var(--text)"><span class="vup">STEEL SILVER</span> · CACHYOS</div>
-<div style="flex: 1; display: flex; flex-direction: column; gap: 10px; font-family: 'Share Tech Mono', monospace; font-size: 11px">
+<div style="padding: 10px 8px; background: var(--window); border: 1px solid var(--border); display: flex; flex-direction: column; gap: 10px">
 
-<div style="display: flex; flex-direction: column; gap: 3px"><span style="color: var(--muted)">CPU</span><span style="font-size: 16px; color: var(--link)">12%</span><span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 12%; background: var(--accent)"></span></span></div>
+<div style="display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="color: var(--muted)">CPU</span><span style="font-family: 'Archivo', sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 18px; color: var(--text)">12%</span></div>
+<span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 12%; background: var(--accent)"></span></span>
+</div>
 
-<div style="display: flex; flex-direction: column; gap: 3px"><span style="color: var(--muted)">GPU</span><span style="font-size: 16px; color: var(--link)">4%</span><span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 4%; background: var(--accent)"></span></span></div>
+<div style="display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="color: var(--muted)">GPU</span><span style="font-family: 'Archivo', sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 18px; color: var(--text)">4%</span></div>
+<span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 4%; background: var(--accent)"></span></span>
+</div>
 
-<div style="display: flex; flex-direction: column; gap: 3px"><span style="color: var(--muted)">RAM</span><span style="font-size: 16px; color: var(--link)">5,9G</span><span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 26%; background: var(--accent)"></span></span></div>
+<div style="display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="color: var(--muted)">RAM</span><span style="font-family: 'Archivo', sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 18px; color: var(--text)">5,9G</span></div>
+<span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 26%; background: var(--accent)"></span></span>
+</div>
 
-<div style="display: flex; flex-direction: column; gap: 3px"><span style="color: var(--muted)">BAT</span><span style="font-size: 16px; color: var(--link)">80%</span><span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 80%; background: var(--accent)"></span></span></div>
+<div style="display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="color: var(--muted)">BAT</span><span style="font-family: 'Archivo', sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 18px; color: var(--text)">80%</span></div>
+<span style="height: 4px; background: var(--viewAlt)"><span style="display: block; height: 4px; width: 80%; background: var(--accent)"></span></span>
+</div>
 
 </div>
+<div style="padding: 8px; background: var(--window); border: 1px solid var(--border)">
+<span style="color: var(--muted)">NET ▲▼ 60s</span>
+<svg aria-hidden="true" width="132" height="44" viewBox="0 0 132 44" fill="none" stroke="var(--accent)" stroke-width="1.5"><path d="M0 34 L12 30 L22 36 L34 18 L46 24 L58 10 L70 28 L82 22 L94 32 L106 14 L118 20 L132 8"></path><path d="M0 43.5 H132" stroke="var(--border)"></path></svg>
 </div>
-<div aria-hidden="true" style="display: flex; gap: 2px; height: 46px; margin: 0 8px; padding: 6px 4px; background: #FFFFFF"><span style="width: 2px; background: #1B2226"></span><span style="width: 1px; background: #1B2226"></span><span style="width: 3px; background: #1B2226"></span><span style="width: 1px; background: #1B2226"></span><span style="width: 1px; background: #1B2226"></span><span style="width: 2px; background: #1B2226"></span><span style="width: 4px; background: #1B2226"></span><span style="width: 1px; background: #1B2226"></span><span style="width: 2px; background: #1B2226"></span><span style="width: 1px; background: #1B2226"></span><span style="width: 3px; background: #1B2226"></span><span style="width: 2px; background: #1B2226"></span><span style="width: 1px; background: #1B2226"></span><span style="width: 2px; background: #1B2226"></span></div>
-<div style="padding: 6px 8px 10px; font-family: 'Share Tech Mono', monospace; font-size: 10px; color: var(--muted)">SLUS-20926 · NTSC</div>
+<div style="padding: 8px; background: var(--window); border: 1px solid var(--border); display: flex; align-items: center; gap: 8px">
+<svg aria-hidden="true" width="56" height="56" viewBox="0 0 60 60" stroke="var(--text)" stroke-width="1"><line x1="30" y1="30" x2="30" y2="2"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(30 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(60 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(90 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(120 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(150 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(180 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(210 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(240 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(270 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(300 30 30)"></line><line x1="30" y1="30" x2="30" y2="2" transform="rotate(330 30 30)"></line></svg>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: var(--muted)">UPTIME</span><span style="font-size: 14px">00:32:10</span></div>
+</div>
+<div style="padding: 8px; background: var(--window); border: 1px solid var(--border); display: flex; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--text)"><span style="width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid var(--text)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 100 100"><path d="M50 0 C54 38 62 46 100 50 C62 54 54 62 50 100 C46 62 38 54 0 50 C38 46 46 38 50 0Z" fill="var(--text)"></path></svg></span></span>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px">▶ 002</span><span style="color: var(--muted)">00:02:45</span></div>
+</div>
+<div style="flex: 1; min-height: 40px; padding: 8px; background: var(--window); border: 1px solid var(--border); display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; overflow: hidden">
+<span style="color: var(--muted)">THEME</span><span style="font-family: 'Michroma', sans-serif; font-size: 11px; letter-spacing: 1px">RED EYE</span>
+</div>
+<div aria-hidden="true" style="display: flex; gap: 2px; height: 40px; padding: 6px; background: #FFFFFF; border: 1px solid var(--border)"><span style="width: 2px; background: #131211"></span><span style="width: 1px; background: #131211"></span><span style="width: 3px; background: #131211"></span><span style="width: 1px; background: #131211"></span><span style="width: 1px; background: #131211"></span><span style="width: 2px; background: #131211"></span><span style="width: 4px; background: #131211"></span><span style="width: 1px; background: #131211"></span><span style="width: 2px; background: #131211"></span><span style="width: 1px; background: #131211"></span><span style="width: 3px; background: #131211"></span><span style="width: 2px; background: #131211"></span><span style="width: 1px; background: #131211"></span><span style="width: 2px; background: #131211"></span></div>
+<span style="color: var(--wallInk)">SLUS-Y2K · NTSC-U</span>
 </aside>
 
-<nav aria-label="Painel" style="position: absolute; left: 270px; bottom: 14px; width: 900px; height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 12px; box-sizing: border-box; background: var(--window); border: 1px solid var(--border); border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.3)">
-<span style="width: 30px; height: 30px; display: grid; place-items: center; background: var(--accent); color: var(--selText); font-family: 'Michroma', sans-serif; font-size: 11px; border-radius: 3px">K</span>
+<nav aria-label="Painel" style="position: absolute; left: 270px; bottom: 14px; width: 900px; height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 12px; box-sizing: border-box; background: var(--window); border: 1px solid var(--border); box-shadow: 0 10px 30px rgba(0,0,0,0.3)">
+<span style="width: 30px; height: 30px; display: grid; place-items: center; background: var(--accent); color: var(--selText); font-family: 'Archivo', sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 14px">y</span>
 <span style="padding: 4px 10px; border-bottom: 2px solid var(--accent); font-weight: 700">Dolphin</span>
 <span style="padding: 4px 10px; border-bottom: 2px solid var(--accent); font-weight: 700">Konsole</span>
 <span style="padding: 4px 10px; color: var(--muted)">Firefox</span>

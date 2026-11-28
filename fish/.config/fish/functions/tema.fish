@@ -53,6 +53,13 @@ function tema --description 'Troca a variante do tema y2k-kde'
     # 4. Konsole: gera o esquema "Y2KCurrent" (o perfil Y2K aponta para ele)
     sed "s|@HOME@|$HOME|g" $base/konsole/$slug.colorscheme.in > ~/.local/share/konsole/Y2KCurrent.colorscheme
 
+    # 4b. Abas do Konsole: folha de estilo com as cores da variante (formato R,G,B)
+    set -l acc_c (string replace -a ';' ',' $acc)
+    set -l mut_c (string replace -a ';' ',' $mut)
+    set -l bg_c (string replace -a ';' ',' $bg)
+    sed -e "s/@ACC@/$acc_c/g" -e "s/@MUT@/$mut_c/g" -e "s/@BG@/$bg_c/g" \
+        $base/konsole-tabs.qss.in > ~/.local/share/konsole/y2k-tabs.qss
+
     # 5. Starship: escolhe a paleta da variante
     sed "s/^palette = .*/palette = \"$star\"/" $base/starship.base.toml > ~/.config/starship.toml
 
