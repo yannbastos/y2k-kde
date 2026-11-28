@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Id": "org.y2k.hud",
+        "Name": "Y2K HUD",
+        "Description": "Painel de sistema modular do tema y2k-kde (segue o esquema de cores ativo)",
+        "Category": "System Information",
+        "Icon": "utilities-system-monitor",
+        "Authors": [ { "Name": "Yann Bastos" } ],
+        "License": "GPL-2.0+",
+        "Version": "0.1",
+        "Website": "https://github.com/yannbastos/y2k-kde"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
