@@ -36,7 +36,7 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 | `assets` | **modelos** (Konsole e seu perfil, abas, Aurorae, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
 | `plasma` | estilo do Plasma `Y2K` (painel, popups, widgets, tooltip) | `~/.local/share/plasma/desktoptheme/Y2K/` |
 | `fish` | o comando `tema` | `~/.config/fish/functions/` |
-| `plasmoid` | widgets `org.y2k.hud` (Y2K HUD) e `org.y2k.switcher` (Y2K Variantes) | `~/.local/share/plasma/plasmoids/` |
+| `plasmoid` | widgets `org.y2k.hud` (Y2K HUD), `org.y2k.switcher` (Y2K Variantes) e `org.y2k.launcher` (Y2K Launcher) | `~/.local/share/plasma/plasmoids/` |
 
 `docs/mockup/` é só referência visual e não é pacote do Stow. Imagens `*.jpg` e a pasta `refs/`
 (referências externas) ficam fora do git. Os PNGs do tema são arte original e vão para o repo.
@@ -78,6 +78,23 @@ plasma-apply-desktoptheme default   # voltar ao Breeze
 ```
 
 O próximo `tema` aplica o `Y2K` de novo.
+
+## Menu de aplicativos (`org.y2k.launcher`)
+
+Substitui o Kickoff no painel ("Conceito A: memory card"). Usa os mesmos modelos e ações do Kickoff:
+categorias, favoritos, busca e suspender/reiniciar/desligar (com a confirmação do Plasma). As cores
+seguem o esquema ativo.
+
+- **Adicionar:** botão direito no painel → "Adicionar widgets" → **Y2K Launcher**; arraste para o
+  começo do painel e remova o Kickoff. A tecla Meta abre o primeiro lançador do painel.
+- **Teclado:** digite para buscar; setas na grade; Tab alterna entre categorias e grade; Enter abre;
+  Esc fecha. Clique direito num bloco adiciona ou remove dos favoritos.
+- **Ícones coloridos:** botão direito no ícone do widget → Configurar → "Usar ícones coloridos"
+  (por padrão são monocromáticos).
+- **Voltar ao Kickoff:** botão direito no painel → "Adicionar widgets" → **Menu de aplicativos**, e
+  remova o Y2K Launcher.
+
+A busca usa todos os buscadores do KRunner, então pode mostrar favoritos e histórico do navegador.
 
 ## Perfil do Konsole
 

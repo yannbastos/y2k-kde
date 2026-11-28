@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Id": "org.y2k.launcher",
+        "Name": "Y2K Launcher",
+        "Description": "Menu de aplicativos do tema y2k-kde (Conceito A: memory card), segue o esquema de cores",
+        "Category": "Application Launchers",
+        "Icon": "start-here-kde",
+        "Authors": [ { "Name": "Yann Bastos" } ],
+        "License": "GPL-2.0+",
+        "Version": "0.1",
+        "Website": "https://github.com/yannbastos/y2k-kde"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [ "org.kde.plasma.launchermenu" ]
+}
