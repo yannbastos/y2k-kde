@@ -35,8 +35,8 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 | `wallpapers` | um wallpaper e uma imagem de login por variante | `~/.local/share/wallpapers/y2k-kde/` |
 | `assets` | **modelos** (Konsole e seu perfil, abas, Aurorae, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
 | `plasma` | estilo do Plasma `Y2K` (painel, popups, widgets, tooltip) | `~/.local/share/plasma/desktoptheme/Y2K/` |
-| `fish` | os comandos `tema` e `y2k-painel` | `~/.config/fish/functions/` |
-| `plasmoid` | widgets `org.y2k.hud` (Y2K HUD), `org.y2k.switcher` (Y2K Variantes) e `org.y2k.launcher` (Y2K Launcher) | `~/.local/share/plasma/plasmoids/` |
+| `fish` | os comandos `tema`, `y2k-painel` e `y2k-krunner` | `~/.config/fish/functions/` |
+| `plasmoid` | widgets `org.y2k.hud` (Y2K HUD), `org.y2k.switcher` (Y2K Variantes) `org.y2k.launcher` (Y2K Launcher) e `org.y2k.query` (Y2K Query) | `~/.local/share/plasma/plasmoids/` |
 
 `docs/mockup/` é só referência visual e não é pacote do Stow. Imagens `*.jpg` e a pasta `refs/`
 (referências externas) ficam fora do git. Os PNGs do tema são arte original e vão para o repo.
@@ -120,6 +120,24 @@ Pré-visualizar sem bloquear: `/usr/lib/kscreenlocker_greet --testing`. Voltar a
 `tema` aplica de novo):
 `kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image --delete`
 
+## Pesquisa flutuante (`org.y2k.query`, "QUERY // 01")
+
+O widget ocupa 2px no painel e abre uma janela centralizada. Busca aplicativos, configurações, calculadora,
+conversor de unidades e arquivos recentes (até 8 resultados). `↑↓` navegam, `Enter` abre, `Esc` ou
+clique fora fecham.
+
+- **Instalar:** adicione o widget **Y2K Query** ao painel.
+- **Atalho:** botão direito no painel → modo de edição → configurar o widget → Atalhos de teclado.
+  Para usar `Alt+Espaço`, tire antes esse atalho do KRunner (Configurações do Sistema → Teclado →
+  Atalhos → KRunner).
+- **Voltar ao KRunner:** remova o atalho do widget e devolva `Alt+Espaço` ao KRunner.
+
+## KRunner enxuto (plano B)
+
+`y2k-krunner` desliga histórico, favoritos e abas do navegador, janelas, linha de comando e atalhos de
+pesquisa na web. Mantém aplicativos, configurações, calculadora, conversor e arquivos recentes. Para
+religar um buscador: Configurações do Sistema → Pesquisa → Plugins.
+
 ## Menu de aplicativos (`org.y2k.launcher`)
 
 Substitui o Kickoff no painel ("Conceito A: memory card"). Usa os mesmos modelos e ações do Kickoff:
@@ -137,7 +155,7 @@ seguem o esquema ativo.
 
 A busca traz só aplicativos e configurações do sistema (buscadores `krunner_services` e
 `krunner_systemsettings`), sem histórico, favoritos do navegador ou arquivos. O KRunner (`Alt+Espaço`)
-continua buscando em tudo.
+segue a configuração do `y2k-krunner`.
 
 ## Perfil do Konsole
 

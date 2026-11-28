@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Id": "org.y2k.query",
+        "Name": "Y2K Query",
+        "Description": "Pesquisa flutuante do tema y2k-kde (QUERY // 01), segue o esquema de cores",
+        "Category": "Utilities",
+        "Icon": "search",
+        "Authors": [ { "Name": "Yann Bastos" } ],
+        "License": "GPL-2.0+",
+        "Version": "0.1",
+        "Website": "https://github.com/yannbastos/y2k-kde"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
