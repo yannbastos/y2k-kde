@@ -61,6 +61,7 @@ escuro em Toxic e Red Eye) e gera:
 | `~/.local/share/konsole/Y2K-<Variante>.colorscheme` | `assets/.local/share/y2k-kde/konsole/<variante>.colorscheme.in` |
 | `~/.local/share/konsole/Y2K.profile` | `assets/.local/share/y2k-kde/konsole/Y2K.profile.in` |
 | `~/.local/share/aurorae/themes/Y2K/` | `assets/.local/share/y2k-kde/aurorae/` |
+| `~/.config/Kvantum/Y2K-<Variante>/` | `assets/.local/share/y2k-kde/kvantum/` |
 | `~/.local/share/plasma/look-and-feel/org.y2k.splash/` | `assets/.local/share/y2k-kde/splash/` |
 | `~/.local/share/konsole/y2k-tabs.qss` | `assets/.local/share/y2k-kde/konsole-tabs.qss.in` |
 
@@ -137,6 +138,22 @@ clique fora fecham.
 `y2k-krunner` desliga histórico, favoritos e abas do navegador, janelas, linha de comando, atalhos de
 pesquisa na web, atalhos globais e Central de aplicativos. Mantém aplicativos, configurações, calculadora, conversor e arquivos recentes. Para
 religar um buscador: Configurações do Sistema → Pesquisa → Plugins.
+
+## Estilo dos aplicativos (Kvantum)
+
+Controles dentro dos apps Qt: botões chanfrados, abas inclinadas, rádio em losango, progresso
+segmentado, rolagem fina. O `tema` gera `~/.config/Kvantum/Y2K-<Variante>/` com as cores **lidas do
+`.colors` da variante** e roda `kvantummanager --set`.
+
+- **Dependência:** `sudo pacman -S kvantum`.
+- **Ligar:** Configurações do Sistema → Cores e temas → Estilo de aplicativo → **kvantum**. Os apps já
+  abertos precisam ser reabertos.
+- **Voltar:** na mesma tela, escolha **Breeze**.
+- **Pré-visualizar sem ligar:** `env QT_STYLE_OVERRIDE=kvantum kvantumpreview -style kvantum`.
+
+Aproximações, por limite do Kvantum: o botão padrão do diálogo tem borda na cor do texto e fundo
+levemente tingido (o texto não pode mudar de cor só nele); o título do group box é normal, sem chip;
+o separador do combobox faz parte do desenho da seta.
 
 ## Menu de aplicativos (`org.y2k.launcher`)
 

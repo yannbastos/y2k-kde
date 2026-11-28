@@ -151,5 +151,26 @@ function tema --description 'Troca a variante do tema y2k-kde'
         kwriteconfig6 --file kscreenlockerrc --group Greeter --key WallpaperPlugin org.kde.image
         kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image file://$lockimg
     end
+    # 13. Kvantum: tema "Y2K-<Id>" com as cores lidas do próprio .colors da variante
+    if type -q kvantummanager
+        set -l paleta ~/.local/share/color-schemes/$id.colors
+        set -l kv ~/.config/Kvantum/Y2K-$id
+        set -l troca -e "s|@BORDER@|$border|g"
+        for par in WIN:Window:BackgroundNormal TEXT:Window:ForegroundNormal MUTED:Window:ForegroundInactive \
+                VIEW:View:BackgroundNormal ALT:View:BackgroundAlternate VIEWTEXT:View:ForegroundNormal \
+                LINK:View:ForegroundLink VISITED:View:ForegroundVisited BTN:Button:BackgroundNormal \
+                BTNTEXT:Button:ForegroundNormal ACC:Selection:BackgroundNormal SELTEXT:Selection:ForegroundNormal \
+                HEADER:Header:BackgroundNormal HEADERTEXT:Header:ForegroundNormal \
+                TOOLTIP:Tooltip:BackgroundNormal TOOLTIPTEXT:Tooltip:ForegroundNormal
+            set -l c (string split : $par)
+            set -l rgb (string split , (kreadconfig6 --file $paleta --group Colors:$c[2] --key $c[3]))
+            set -a troca -e "s|@$c[1]@|"(printf '#%02X%02X%02X' $rgb)"|g"
+        end
+        mkdir -p $kv
+        sed $troca $base/kvantum/Y2K.svg.in > $kv/Y2K-$id.svg
+        sed $troca $base/kvantum/Y2K.kvconfig.in > $kv/Y2K-$id.kvconfig
+        kvantummanager --set Y2K-$id >/dev/null 2>&1
+        or echo "tema: kvantummanager não aplicou o tema Y2K-$id" >&2
+    end
     echo "✓ $id aplicado — janelas novas do Konsole já vêm na variante"
 end
