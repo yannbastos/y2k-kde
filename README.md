@@ -110,6 +110,14 @@ e o topo direito livres para o relógio e o campo de senha. A escolha é manual 
 
 Para voltar: no mesmo módulo, escolha o papel de parede anterior ou use o botão de redefinir.
 
+## Tela de bloqueio
+
+O `tema` põe na tela de bloqueio a imagem `login-<variante>.png` da variante (`kscreenlockerrc`,
+grupos `Greeter` → `Wallpaper` → `org.kde.image` → `General`, chave `Image`). Ela fica nítida na
+entrada e desfocada quando o campo de senha aparece. Pré-visualizar sem bloquear:
+`/usr/lib/kscreenlocker_greet --testing`. Voltar ao padrão:
+`kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image --delete`
+
 ## Menu de aplicativos (`org.y2k.launcher`)
 
 Substitui o Kickoff no painel ("Conceito A: memory card"). Usa os mesmos modelos e ações do Kickoff:
