@@ -9,6 +9,7 @@ Tema para KDE Plasma 6 com estética Y2K / PlayStation 2: cromado, prata metáli
 | **Steel Silver** | prata metálico com detalhes em azul     | em andamento   |
 | **Toxic**        | verde ácido / radioativo                | planejada      |
 | **Red Eye**      | escuro com acentos em vermelho          | planejada      |
+| **Millennium**   | creme com azul-cobalto e preto          | planejada      |
 
 ## Mockups
 
@@ -18,6 +19,7 @@ referência visual para converter cada parte em arquivos do KDE.
 - [Steel Silver](docs/mockup/steel-silver.html)
 - [Toxic](docs/mockup/toxic.html)
 - [Red Eye](docs/mockup/red-eye.html)
+- [Millennium](docs/mockup/millennium.html)
 
 ## Estrutura (GNU Stow)
 
