@@ -22,27 +22,33 @@ function tema --description 'Troca a variante do tema y2k-kde'
     set -l header; set -l htext; set -l hinact; set -l hintext
     set -l accent; set -l seltext; set -l border; set -l alert
     set -l htext_rgb; set -l hintext_rgb
+    # splash: parede, grade (#AARRGGBB), tinta e nome da variante
+    set -l wall; set -l grid; set -l ink; set -l nome
     switch $argv[1]
         case steel steel-silver silver
             set slug steel-silver; set id SteelSilver; set star steel_silver; set icons Papirus-Light
+            set wall '#D3DCE6'; set grid '#141B2226'; set ink '#1B2226'; set nome 'STEEL SILVER'
             set acc '87;151;181'; set key '119;169;172'; set mut '135;148;160'; set bg '22;28;33'
             set header '#A8B6C6'; set htext '#1B2226'; set hinact '#CED6DE'; set hintext '#56626C'
             set accent '#5797B5'; set seltext '#1B2226'; set border '#9AA8B8'; set alert '#C8102E'
             set htext_rgb '27,34,38'; set hintext_rgb '86,98,108'
         case toxic
             set slug toxic; set id Toxic; set star toxic; set icons Papirus-Dark
+            set wall '#090A07'; set grid '#1A7BD13A'; set ink '#7BD13A'; set nome 'TOXIC'
             set acc '123;209;58'; set key '207;219;112'; set mut '142;149;124'; set bg '6;8;5'
             set header '#1A2010'; set htext '#DCE0C8'; set hinact '#12160C'; set hintext '#8E957C'
             set accent '#7BD13A'; set seltext '#0E1208'; set border '#34401D'; set alert '#E8485F'
             set htext_rgb '220,224,200'; set hintext_rgb '142,149,124'
         case red red-eye redeye
             set slug red-eye; set id RedEye; set star red_eye; set icons Papirus-Dark
+            set wall '#120607'; set grid '#2E8C3035'; set ink '#8C3035'; set nome 'RED EYE'
             set acc '231;179;98'; set key '217;118;122'; set mut '154;138;134'; set bg '10;4;5'
             set header '#2B0B0C'; set htext '#D8CFCB'; set hinact '#160A0B'; set hintext '#9A8A86'
             set accent '#8C3035'; set seltext '#FFFFFF'; set border '#4D1A1E'; set alert '#E8485F'
             set htext_rgb '216,207,203'; set hintext_rgb '154,138,134'
         case millennium mil
             set slug millennium; set id Millennium; set star millennium; set icons Papirus-Light
+            set wall '#E8DCC4'; set grid '#14131211'; set ink '#2440C8'; set nome 'MILLENNIUM'
             set acc '110;134;240'; set key '185;196;245'; set mut '140;147;174'; set bg '14;18;32'
             set header '#131211'; set htext '#EFE5D2'; set hinact '#3A3833'; set hintext '#DDD0B8'
             set accent '#2440C8'; set seltext '#FFFFFF'; set border '#BFB29A'; set alert '#C8102E'
@@ -116,5 +122,15 @@ function tema --description 'Troca a variante do tema y2k-kde'
         plasma-apply-desktoptheme Y2K >/dev/null
     end
 
+    # 10. Splash (tela de carregamento): gera o pacote com as cores da variante.
+    #     Grava só o ksplashrc: plasma-apply-lookandfeel resetaria o resto do tema.
+    set -l sdir ~/.local/share/plasma/look-and-feel/org.y2k.splash
+    mkdir -p $sdir/contents/splash
+    cp $base/splash/metadata.json $sdir/metadata.json
+    sed -e "s|@WALL@|$wall|g" -e "s|@GRID@|$grid|g" -e "s|@INK@|$ink|g" -e "s|@ACCENT@|$accent|g" \
+        -e "s|@NAME@|$nome|g" -e "s|@STAR@|file://$HOME/.local/share/y2k-kde/y2k-star.svg|g" \
+        $base/splash/Splash.qml.in > $sdir/contents/splash/Splash.qml
+    kwriteconfig6 --file ksplashrc --group KSplash --key Theme org.y2k.splash
+    kwriteconfig6 --file ksplashrc --group KSplash --key Engine KSplashQML
     echo "✓ $id aplicado — janelas novas do Konsole já vêm na variante"
 end

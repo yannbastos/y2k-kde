@@ -32,7 +32,7 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 | `konsole` | imagens de fundo | `~/.local/share/konsole/` |
 | `fastfetch` | logo `y2k-eye.txt` | `~/.config/fastfetch/` |
 | `fonts` | Michroma, Rajdhani, Share Tech Mono, Bebas Neue e Archivo | `~/.local/share/fonts/y2k-kde/` |
-| `wallpapers` | um wallpaper por variante | `~/.local/share/wallpapers/y2k-kde/` |
+| `wallpapers` | um wallpaper e uma imagem de login por variante | `~/.local/share/wallpapers/y2k-kde/` |
 | `assets` | **modelos** (Konsole e seu perfil, abas, Aurorae, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
 | `plasma` | estilo do Plasma `Y2K` (painel, popups, widgets, tooltip) | `~/.local/share/plasma/desktoptheme/Y2K/` |
 | `fish` | os comandos `tema` e `y2k-painel` | `~/.config/fish/functions/` |
@@ -61,6 +61,7 @@ escuro em Toxic e Red Eye) e gera:
 | `~/.local/share/konsole/Y2K-<Variante>.colorscheme` | `assets/.local/share/y2k-kde/konsole/<variante>.colorscheme.in` |
 | `~/.local/share/konsole/Y2K.profile` | `assets/.local/share/y2k-kde/konsole/Y2K.profile.in` |
 | `~/.local/share/aurorae/themes/Y2K/` | `assets/.local/share/y2k-kde/aurorae/` |
+| `~/.local/share/plasma/look-and-feel/org.y2k.splash/` | `assets/.local/share/y2k-kde/splash/` |
 | `~/.local/share/konsole/y2k-tabs.qss` | `assets/.local/share/y2k-kde/konsole-tabs.qss.in` |
 
 A variante ativa fica em `~/.local/state/y2k-kde/current`. Abra um Konsole novo para ver o terminal.
@@ -78,6 +79,32 @@ plasma-apply-desktoptheme default   # voltar ao Breeze
 ```
 
 O próximo `tema` aplica o `Y2K` de novo.
+
+## Splash (tela de carregamento)
+
+O `tema` gera o pacote `org.y2k.splash` com as cores da variante e grava só o `ksplashrc`
+(`[KSplash] Theme=org.y2k.splash`, `Engine=KSplashQML`). **Não** aplique o "Y2K Splash" como Tema
+Global nem use `plasma-apply-lookandfeel`: isso resetaria o resto do tema.
+
+```fish
+ksplashqml org.y2k.splash --test    # pré-visualizar (tela cheia; feche com Ctrl+C no terminal)
+kwriteconfig6 --file ksplashrc --group KSplash --key Theme org.kde.breeze.desktop    # voltar ao Breeze
+```
+
+O próximo `tema` ativa o splash Y2K de novo.
+
+## Tela de login
+
+O gerenciador de login usado é o **Plasma Login Manager**, que não aceita temas: só a imagem de fundo.
+Há uma imagem por variante em `~/.local/share/wallpapers/y2k-kde/login-<variante>.png`, com o centro
+e o topo direito livres para o relógio e o campo de senha. A escolha é manual e não segue o `tema`.
+
+1. `systemsettings kcm_plasmalogin` (módulo "Tela de login").
+2. Tipo de papel de parede: Imagem → adicionar → escolher o PNG (a pasta `.local` é oculta: `Ctrl+H`
+   no seletor, ou cole o caminho).
+3. Aplicar e informar a senha. O módulo copia a imagem para a pasta do usuário do login.
+
+Para voltar: no mesmo módulo, escolha o papel de parede anterior ou use o botão de redefinir.
 
 ## Menu de aplicativos (`org.y2k.launcher`)
 

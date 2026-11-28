@@ -1,0 +1,128 @@
+// y2k-kde — MODELO do splash. ~/.local/share/plasma/look-and-feel/org.y2k.splash/ é gerado pelo comando tema.
+// Marcadores preenchidos pela variante: @WALL@ @GRID@ @INK@ @ACCENT@ @NAME@ @STAR@
+import QtQuick
+
+Rectangle {
+    id: root
+    color: "@WALL@"
+
+    // o ksplashqml informa de 1 a 6 conforme o carregamento
+    property int stage: 0
+    readonly property int stages: 6
+    property real progress: Math.max(0, Math.min(1, stage / stages))
+    Behavior on progress { NumberAnimation { duration: 500; easing.type: Easing.OutCubic } }
+
+    readonly property color ink: "@INK@"
+    readonly property color accent: "@ACCENT@"
+    readonly property string mono: "Share Tech Mono"
+
+    // grade de 1px a cada 48px, cobrindo a tela inteira
+    Repeater {
+        model: Math.ceil(root.width / 48)
+        Rectangle { required property int index; x: index * 48; width: 1; height: root.height; color: "@GRID@" }
+    }
+    Repeater {
+        model: Math.ceil(root.height / 48)
+        Rectangle { required property int index; y: index * 48; height: 1; width: root.width; color: "@GRID@" }
+    }
+
+    // o conteúdo é desenhado em 1920x1080 e escalado proporcionalmente
+    Item {
+        id: stageItem
+        width: 1920
+        height: 1080
+        anchors.centerIn: parent
+        scale: Math.min(root.width / 1920, root.height / 1080)
+
+        component Plus: Text { text: "+"; color: root.accent; font.family: root.mono; font.pixelSize: 28 }
+        component Mono: Text { color: root.ink; font.family: root.mono; font.pixelSize: 12; font.letterSpacing: 2; textFormat: Text.PlainText }
+
+        Plus { x: 18; y: 10 }
+        Plus { anchors.right: parent.right; anchors.rightMargin: 18; y: 10 }
+        Plus { x: 18; anchors.bottom: parent.bottom; anchors.bottomMargin: 10 }
+        Plus { anchors.right: parent.right; anchors.rightMargin: 18; anchors.bottom: parent.bottom; anchors.bottomMargin: 10 }
+
+        Mono { x: 56; y: 24; text: "SCPH-50001 · @NAME@" }
+        Mono { anchors.right: parent.right; anchors.rightMargin: 56; y: 24; text: "▶ 002" }
+
+        Column {
+            anchors.centerIn: parent
+            spacing: 18
+
+            Item {
+                width: 560
+                height: 260
+                Canvas {            // mira: círculo tracejado e 4 traços
+                    anchors.centerIn: parent
+                    width: 260; height: 260
+                    onPaint: {
+                        const c = getContext("2d")
+                        c.reset()
+                        c.strokeStyle = root.ink
+                        c.globalAlpha = 0.6
+                        c.lineWidth = 1
+                        c.setLineDash([4, 6])
+                        c.beginPath(); c.arc(130, 130, 108, 0, Math.PI * 2); c.stroke()
+                        c.setLineDash([])
+                        c.beginPath()
+                        c.moveTo(130, 0); c.lineTo(130, 40); c.moveTo(130, 220); c.lineTo(130, 260)
+                        c.moveTo(0, 130); c.lineTo(40, 130); c.moveTo(220, 130); c.lineTo(260, 130)
+                        c.stroke()
+                    }
+                }
+                Image {
+                    anchors.centerIn: parent
+                    source: "@STAR@"
+                    sourceSize: Qt.size(180, 180)
+                    width: 180; height: 180
+                }
+            }
+
+            Text {
+                anchors.horizontalCenter: parent.horizontalCenter
+                text: "y2k-kde"
+                color: root.ink
+                font.family: "Archivo"
+                font.italic: true
+                font.weight: Font.Black
+                font.pixelSize: 72
+            }
+
+            Column {
+                spacing: 8
+                Item {
+                    width: 560; height: 16
+                    Mono { text: "LOADING // MEMORY CARD (8MB) SLOT 1" }
+                    Mono { anchors.right: parent.right; text: String(Math.round(root.progress * 100)).padStart(3, "0") + "%" }
+                }
+                Row {               // 24 segmentos inclinados (skew -20°)
+                    spacing: 4
+                    Repeater {
+                        model: 24
+                        Rectangle {
+                            required property int index
+                            readonly property bool on: index < Math.round(root.progress * 24)
+                            readonly property real s: 0.364
+                            width: (560 - 23 * 4) / 24
+                            height: 22
+                            antialiasing: true
+                            color: on ? root.accent : "transparent"
+                            border.width: 1
+                            border.color: on ? root.accent : root.ink
+                            opacity: on ? 1 : 0.35
+                            transform: Matrix4x4 { matrix: Qt.matrix4x4(1, -0.364, 0, 4,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1) }
+                        }
+                    }
+                }
+                Mono { anchors.horizontalCenter: parent.horizontalCenter; text: "NÃO DESLIGUE O CONSOLE" }
+            }
+        }
+
+        Mono {
+            anchors.horizontalCenter: parent.horizontalCenter
+            anchors.bottom: parent.bottom
+            anchors.bottomMargin: 26
+            text: "CACHYOS · PLASMA 6.8 · WHAT YOU SEE IS WHAT YOU RUN"
+        }
+    }
+}

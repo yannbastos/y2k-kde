@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "org.y2k.splash",
+        "Name": "Y2K Splash",
+        "Description": "Tela de carregamento do tema y2k-kde (gerada pelo comando tema)",
+        "Authors": [ { "Name": "Yann Bastos" } ],
+        "License": "GPL-2.0+",
+        "Version": "0.1",
+        "Website": "https://github.com/yannbastos/y2k-kde"
+    }
+}
