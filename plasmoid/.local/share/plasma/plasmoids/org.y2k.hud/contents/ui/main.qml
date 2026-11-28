@@ -31,7 +31,7 @@ PlasmoidItem {
 
     // ---------- dados ----------
     Sensors.Sensor { id: cpu; sensorId: "cpu/all/usage"; updateRateLimit: 1000 }
-    Sensors.Sensor { id: gpu; sensorId: "gpu/all/usage"; updateRateLimit: 1000 }
+    Sensors.Sensor { id: gpu; sensorId: "gpu/gpu0/usage"; updateRateLimit: 1000 }
     Sensors.Sensor { id: ram; sensorId: "memory/physical/usedPercent"; updateRateLimit: 2000 }
     Sensors.Sensor { id: ramUsed; sensorId: "memory/physical/used"; updateRateLimit: 2000 }
     Sensors.Sensor { id: netDown; sensorId: "network/all/download"; updateRateLimit: 1000 }
@@ -214,7 +214,7 @@ PlasmoidItem {
                 }
                 MonoText {
                     Layout.alignment: Qt.AlignHCenter
-                    text: "NITRO-01 · 26.4°S"
+                    text: "NITRO-01 · SECTOR 07"
                     color: root.cMuted
                 }
             }
