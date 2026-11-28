@@ -10,6 +10,15 @@ Tema para KDE Plasma 6 com estética Y2K / PlayStation 2: cromado, prata metáli
 | **Toxic**        | verde ácido / radioativo                | planejada      |
 | **Red Eye**      | escuro com acentos em vermelho          | planejada      |
 
+## Mockups
+
+Cada tema tem um mockup do desktop em `docs/mockup/<tema>.html` (abre no navegador). Ele é a
+referência visual para converter cada parte em arquivos do KDE.
+
+- [Steel Silver](docs/mockup/steel-silver.html)
+- [Toxic](docs/mockup/toxic.html)
+- [Red Eye](docs/mockup/red-eye.html)
+
 ## Estrutura (GNU Stow)
 
 Cada pasta de primeiro nível é um **pacote do Stow** e espelha a estrutura da `~`.
@@ -27,6 +36,7 @@ y2k-kde/
 ├── fastfetch/                       # pacote "fastfetch"
 │   └── .config/fastfetch/
 │       └── config.jsonc             # → ~/.config/fastfetch/config.jsonc
+├── docs/mockup/                     # referência visual (não é pacote do Stow)
 ├── .gitignore
 └── README.md
 ```
