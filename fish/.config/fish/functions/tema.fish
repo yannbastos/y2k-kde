@@ -145,11 +145,5 @@ function tema --description 'Troca a variante do tema y2k-kde'
             /org/freedesktop/Accounts/User(id -u) org.freedesktop.Accounts.User SetIconFile s $avatar >/dev/null 2>&1
         or echo "tema: não foi possível trocar o avatar (AccountsService)" >&2
     end
-    # 12. Tela de bloqueio: usa a imagem de login da variante (centro livre para relógio e senha)
-    set -l lockimg ~/.local/share/wallpapers/y2k-kde/login-$slug.png
-    if test -f $lockimg
-        kwriteconfig6 --file kscreenlockerrc --group Greeter --key WallpaperPlugin org.kde.image
-        kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image file://$lockimg
-    end
     echo "✓ $id aplicado — janelas novas do Konsole já vêm na variante"
 end

@@ -101,7 +101,7 @@ O próximo `tema` ativa o splash Y2K de novo.
 
 O gerenciador de login usado é o **Plasma Login Manager**, que não aceita temas: só a imagem de fundo.
 Há uma imagem por variante em `~/.local/share/wallpapers/y2k-kde/login-<variante>.png`, com o centro
-e o topo direito livres para o relógio e o campo de senha. A escolha é manual e não segue o `tema`.
+e o topo direito livres para o relógio e o campo de senha. A escolha é manual e não segue o `tema`. A recomendada é a neutra, `login-system.png`.
 
 1. `systemsettings kcm_plasmalogin` (módulo "Tela de login").
 2. Tipo de papel de parede: Imagem → adicionar → escolher o PNG (a pasta `.local` é oculta: `Ctrl+H`
@@ -112,11 +112,16 @@ Para voltar: no mesmo módulo, escolha o papel de parede anterior ou use o botã
 
 ## Tela de bloqueio
 
-O `tema` põe na tela de bloqueio a imagem `login-<variante>.png` da variante (`kscreenlockerrc`,
-grupos `Greeter` → `Wallpaper` → `org.kde.image` → `General`, chave `Image`). Ela fica nítida na
-entrada e desfocada quando o campo de senha aparece. Pré-visualizar sem bloquear:
-`/usr/lib/kscreenlocker_greet --testing`. Voltar ao padrão:
-`kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image --delete`
+Usa a imagem neutra `login-system.png` (grafite, sem cor de variante). É configurada **uma vez**, fora
+do `tema`, então não muda ao trocar de variante:
+
+```fish
+kwriteconfig6 --file kscreenlockerrc --group Greeter --key WallpaperPlugin org.kde.image
+kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image file://$HOME/.local/share/wallpapers/y2k-kde/login-system.png
+```
+
+Pré-visualizar sem bloquear: `/usr/lib/kscreenlocker_greet --testing`. Voltar ao padrão: o segundo
+comando com `--delete` no lugar do valor.
 
 ## Menu de aplicativos (`org.y2k.launcher`)
 
