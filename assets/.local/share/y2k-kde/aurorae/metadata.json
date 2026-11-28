@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Id": "Y2K",
+        "Name": "Y2K",
+        "Description": "Decoração do tema y2k-kde (gerada pelo comando tema)",
+        "Authors": [
+            {
+                "Name": "Yann Bastos"
+            }
+        ],
+        "License": "GPL-2.0+",
+        "Version": "0.1",
+        "Website": "https://github.com/yannbastos/y2k-kde"
+    }
+}

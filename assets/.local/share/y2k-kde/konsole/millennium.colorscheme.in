@@ -62,13 +62,13 @@ Color=79,62,133
 Color=162,141,216
 
 [Color6]
-Color=185,196,245
+Color=95,184,200
 
 [Color6Faint]
-Color=117,125,160
+Color=63,118,133
 
 [Color6Intense]
-Color=206,214,248
+Color=143,205,216
 
 [Color7]
 Color=232,220,196
@@ -91,6 +91,6 @@ Color=244,238,226
 [General]
 Blur=true
 ColorRandomization=false
-Description=Y2K Current (Millennium)
+Description=Y2K Millennium
 Opacity=0.92
 Wallpaper=@HOME@/.local/share/konsole/y2k-bg-millennium.png

@@ -29,11 +29,11 @@ O arquivo real fica no repositório. Na home só existe um link simbólico apont
 | Pacote | O que tem | Onde aparece na home |
 |---|---|---|
 | `colors` | 4 esquemas: `SteelSilver`, `Toxic`, `RedEye`, `Millennium` | `~/.local/share/color-schemes/` |
-| `konsole` | perfil `Y2K` e imagens de fundo | `~/.local/share/konsole/` |
+| `konsole` | imagens de fundo | `~/.local/share/konsole/` |
 | `fastfetch` | logo `y2k-eye.txt` | `~/.config/fastfetch/` |
 | `fonts` | Michroma, Rajdhani, Share Tech Mono, Bebas Neue e Archivo | `~/.local/share/fonts/y2k-kde/` |
 | `wallpapers` | um wallpaper por variante | `~/.local/share/wallpapers/y2k-kde/` |
-| `assets` | **modelos** (Konsole, abas do Konsole, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
+| `assets` | **modelos** (Konsole e seu perfil, abas, Aurorae, Starship, fastfetch) e o ícone `y2k-star.svg` | `~/.local/share/y2k-kde/` |
 | `fish` | o comando `tema` | `~/.config/fish/functions/` |
 | `plasmoid` | widgets `org.y2k.hud` (Y2K HUD) e `org.y2k.switcher` (Y2K Variantes) | `~/.local/share/plasma/plasmoids/` |
 
@@ -57,10 +57,29 @@ escuro em Toxic e Red Eye) e gera:
 |---|---|
 | `~/.config/starship.toml` | `assets/.local/share/y2k-kde/starship.base.toml` |
 | `~/.config/fastfetch/config.jsonc` | `assets/.local/share/y2k-kde/fastfetch.base.jsonc` |
-| `~/.local/share/konsole/Y2KCurrent.colorscheme` | `assets/.local/share/y2k-kde/konsole/<variante>.colorscheme.in` |
+| `~/.local/share/konsole/Y2K-<Variante>.colorscheme` | `assets/.local/share/y2k-kde/konsole/<variante>.colorscheme.in` |
+| `~/.local/share/konsole/Y2K.profile` | `assets/.local/share/y2k-kde/konsole/Y2K.profile.in` |
+| `~/.local/share/aurorae/themes/Y2K/` | `assets/.local/share/y2k-kde/aurorae/` |
 | `~/.local/share/konsole/y2k-tabs.qss` | `assets/.local/share/y2k-kde/konsole-tabs.qss.in` |
 
 A variante ativa fica em `~/.local/state/y2k-kde/current`. Abra um Konsole novo para ver o terminal.
+
+## Perfil do Konsole
+
+O perfil `Y2K` também é um **modelo**: o `tema` gera `Y2K.profile` trocando `@SCHEME@` pelo esquema da
+variante. Para mudar fonte ou outras opções, edite `Y2K.profile.in`; mudanças feitas pela interface
+do Konsole são sobrescritas na próxima troca de variante.
+
+## Decoração de janelas (Aurorae "Y2K")
+
+O `tema` gera a decoração SVG `Y2K` com as cores da variante e a ativa (`kwinrc`:
+`library=org.kde.kwin.aurorae.v2`, `theme=__aurorae__svg__Y2K`). Requer o pacote `aurorae`.
+
+O plugin guarda o tema em memória pelo nome, então o `tema` passa pelo Breeze e volta para o KWin
+reler os SVGs. Por isso as barras de título piscam a cada troca.
+
+Para voltar ao Breeze: Configurações do Sistema → Decorações de janela (o próximo `tema` ativa a
+Y2K de novo).
 
 ## Abas angulares do Konsole
 
@@ -81,7 +100,7 @@ existe `konsole --hide-toolbars`.
 
 ## Instalação numa máquina nova
 
-Requisitos: `git`, `stow`, fish, KDE Plasma 6, Konsole, fastfetch, starship e o tema de ícones Papirus.
+Requisitos: `git`, `stow`, fish, KDE Plasma 6, Konsole, fastfetch, starship, `aurorae` e o tema de ícones Papirus.
 Os comandos abaixo são para o fish.
 
 ```fish

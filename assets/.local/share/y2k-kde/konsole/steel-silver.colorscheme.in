@@ -91,6 +91,6 @@ Color=228,232,238
 [General]
 Blur=true
 ColorRandomization=false
-Description=Y2K Current (Steel Silver)
+Description=Y2K Steel Silver
 Opacity=0.92
 Wallpaper=@HOME@/.local/share/konsole/y2k-bg-steel-silver.png

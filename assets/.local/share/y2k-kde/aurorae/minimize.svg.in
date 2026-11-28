@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="24" viewBox="0 0 160 24">
+<g id="active"><rect x="0" y="0" width="30" height="24" fill="#000000" fill-opacity="0"/><g transform="translate(0,0)"><path d="M10.5 16.5 H19.5" stroke="@HTEXT@" stroke-width="1.4" fill="none"/></g></g>
+<g id="inactive"><rect x="32" y="0" width="30" height="24" fill="#000000" fill-opacity="0"/><g transform="translate(32,0)"><path d="M10.5 16.5 H19.5" stroke="@HINTEXT@" stroke-width="1.4" fill="none"/></g></g>
+<g id="hover"><rect x="64" y="0" width="30" height="24" fill="@ACCENT@"/><g transform="translate(64,0)"><path d="M10.5 16.5 H19.5" stroke="@SELTEXT@" stroke-width="1.4" fill="none"/></g></g>
+<g id="pressed"><rect x="96" y="0" width="30" height="24" fill="@ACCENT@"/><g transform="translate(96,0)"><path d="M10.5 16.5 H19.5" stroke="@SELTEXT@" stroke-width="1.4" fill="none"/></g></g>
+<g id="deactivated"><rect x="128" y="0" width="30" height="24" fill="#000000" fill-opacity="0"/><g transform="translate(128,0)"><path d="M10.5 16.5 H19.5" stroke="@HINTEXT@" stroke-width="1.4" fill="none"/></g></g>
+</svg>

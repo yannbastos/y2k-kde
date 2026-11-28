@@ -44,13 +44,13 @@ Color=143,109,61
 Color=238,202,145
 
 [Color4]
-Color=231,179,98
+Color=143,184,232
 
 [Color4Faint]
-Color=143,109,61
+Color=90,112,141
 
 [Color4Intense]
-Color=238,202,145
+Color=177,205,239
 
 [Color5]
 Color=150,120,200
@@ -62,13 +62,13 @@ Color=94,74,122
 Color=182,160,216
 
 [Color6]
-Color=217,118,122
+Color=127,191,200
 
 [Color6Faint]
-Color=134,72,75
+Color=80,116,122
 
 [Color6Intense]
-Color=228,159,162
+Color=165,210,216
 
 [Color7]
 Color=216,207,203
@@ -91,6 +91,6 @@ Color=236,231,229
 [General]
 Blur=true
 ColorRandomization=false
-Description=Y2K Current (Red Eye)
+Description=Y2K Red Eye
 Opacity=0.92
 Wallpaper=@HOME@/.local/share/konsole/y2k-bg-red-eye.png

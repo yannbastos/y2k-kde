@@ -44,13 +44,13 @@ Color=141,111,61
 Color=238,202,145
 
 [Color4]
-Color=123,209,58
+Color=87,151,181
 
 [Color4Faint]
-Color=76,129,37
+Color=55,94,111
 
 [Color4Intense]
-Color=163,223,117
+Color=137,182,203
 
 [Color5]
 Color=150,120,200
@@ -62,13 +62,13 @@ Color=92,75,122
 Color=182,160,216
 
 [Color6]
-Color=207,219,112
+Color=95,200,184
 
 [Color6Faint]
-Color=127,135,69
+Color=59,123,112
 
 [Color6Intense]
-Color=221,230,155
+Color=143,216,205
 
 [Color7]
 Color=220,224,200
@@ -91,6 +91,6 @@ Color=238,240,228
 [General]
 Blur=true
 ColorRandomization=false
-Description=Y2K Current (Toxic)
+Description=Y2K Toxic
 Opacity=0.92
 Wallpaper=@HOME@/.local/share/konsole/y2k-bg-toxic.png
