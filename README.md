@@ -127,15 +127,15 @@ conversor de unidades e arquivos recentes (até 8 resultados). `↑↓` navegam,
 clique fora fecham.
 
 - **Instalar:** adicione o widget **Y2K Query** ao painel.
-- **Atalho:** botão direito no painel → modo de edição → configurar o widget → Atalhos de teclado.
-  Para usar `Alt+Espaço`, tire antes esse atalho do KRunner (Configurações do Sistema → Teclado →
-  Atalhos → KRunner).
+- **Atalho:** `Alt+Espaço` é do widget, e o KRunner fica em `Alt+F2` (e na tecla `Search`). Numa máquina
+  nova: tire `Alt+Espaço` do KRunner (Configurações do Sistema → Teclado → Atalhos → KRunner) e
+  depois defina-o no widget (modo de edição do painel → configurar o widget → Atalhos de teclado).
 - **Voltar ao KRunner:** remova o atalho do widget e devolva `Alt+Espaço` ao KRunner.
 
 ## KRunner enxuto (plano B)
 
-`y2k-krunner` desliga histórico, favoritos e abas do navegador, janelas, linha de comando e atalhos de
-pesquisa na web. Mantém aplicativos, configurações, calculadora, conversor e arquivos recentes. Para
+`y2k-krunner` desliga histórico, favoritos e abas do navegador, janelas, linha de comando, atalhos de
+pesquisa na web, atalhos globais e Central de aplicativos. Mantém aplicativos, configurações, calculadora, conversor e arquivos recentes. Para
 religar um buscador: Configurações do Sistema → Pesquisa → Plugins.
 
 ## Menu de aplicativos (`org.y2k.launcher`)

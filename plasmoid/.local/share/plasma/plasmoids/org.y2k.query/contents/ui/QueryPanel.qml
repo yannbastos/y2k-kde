@@ -105,8 +105,8 @@ Item {
         }
 
         // "+" por fora da borda: canto superior esquerdo e inferior direito
-        Text { text: "+"; color: Kirigami.Theme.textColor; font.family: view.fMono; font.pixelSize: 18; x: -12; y: -16 }
-        Text { text: "+"; color: Kirigami.Theme.textColor; font.family: view.fMono; font.pixelSize: 18; x: parent.width + 2; y: parent.height - 6 }
+        Text { text: "+"; color: Kirigami.Theme.highlightColor; font.family: view.fMono; font.pixelSize: 18; x: -12; y: -16 }
+        Text { text: "+"; color: Kirigami.Theme.highlightColor; font.family: view.fMono; font.pixelSize: 18; x: parent.width + 2; y: parent.height - 6 }
 
         // ---------- cabeçalho ----------
         Item {
